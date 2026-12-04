@@ -1,5 +1,6 @@
 import { useState, useEffect } from 'react';
 import { Menu, X, Phone, Calendar, Facebook } from 'lucide-react';
+import { USTAWIENIA, asset } from '../content';
 
 export default function Header() {
   const [isOpen, setIsOpen] = useState(false);
@@ -36,7 +37,7 @@ export default function Header() {
         {/* Logo and Brand Title */}
         <a href="#" className="flex items-center gap-3 group">
           <img
-            src="https://i.ibb.co/TxnBQf0H/613302369-122168003180823864-3793124179119175346-n.jpg"
+            src={asset(USTAWIENIA.logo)}
             alt="PTTK Swornegacie Logo"
             width="56"
             height="56"
@@ -73,7 +74,7 @@ export default function Header() {
         <div className="hidden lg:flex items-center gap-3">
           {/* Facebook Link */}
           <a
-            href="https://www.facebook.com/profile.php?id=61574715944986"
+            href={USTAWIENIA.facebook}
             target="_blank"
             rel="noopener noreferrer"
             className="p-2 rounded-full border border-tawerna-gold/30 text-tawerna-sand hover:text-[#1877F2] hover:border-[#1877F2] hover:bg-white/5 transition-all duration-300"
@@ -95,11 +96,11 @@ export default function Header() {
 
           {/* Call Button */}
           <a
-            href="tel:+48798550017"
+            href={`tel:${USTAWIENIA.telefonLink}`}
             className="flex items-center gap-1.5 bg-tawerna-gold hover:bg-tawerna-gold-hover text-tawerna-dark font-sans font-bold text-xs px-3 py-1.5 rounded-md transition-all shadow-md"
           >
             <Phone className="w-3.5 h-3.5" />
-            798 550 017
+            {USTAWIENIA.telefon}
           </a>
         </div>
 
@@ -146,7 +147,7 @@ export default function Header() {
               Booking.com
             </a>
             <a
-              href="https://www.facebook.com/profile.php?id=61574715944986"
+              href={USTAWIENIA.facebook}
               target="_blank"
               rel="noopener noreferrer"
               className="flex items-center justify-center gap-1.5 bg-[#1877F2] text-white text-xs font-bold py-2.5 rounded-md text-center"
@@ -156,11 +157,11 @@ export default function Header() {
             </a>
           </div>
           <a
-            href="tel:+48798550017"
+            href={`tel:${USTAWIENIA.telefonLink}`}
             className="flex items-center justify-center gap-2 bg-tawerna-gold text-tawerna-dark font-bold py-3 rounded-md text-center shadow-md transition"
           >
             <Phone className="w-4 h-4" />
-            Zadzwoń: 798 550 017
+            Zadzwoń: {USTAWIENIA.telefon}
           </a>
         </div>
       </div>

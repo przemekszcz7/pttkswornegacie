@@ -1,5 +1,6 @@
 import React from 'react';
 import { Phone, Mail, MapPin, Facebook, Compass, Calendar } from 'lucide-react';
+import { STRONA, USTAWIENIA, asset } from '../content';
 
 interface FooterProps {
   onOpenPrivacy?: () => void;
@@ -41,7 +42,7 @@ export default function Footer({ onOpenPrivacy, onOpenTerms, onOpenCookies }: Fo
         <div className="md:col-span-5 flex flex-col gap-4 text-left">
           <div className="flex items-center gap-3">
             <img
-              src="https://i.ibb.co/TxnBQf0H/613302369-122168003180823864-3793124179119175346-n.jpg"
+              src={asset(USTAWIENIA.logo)}
               alt="PTTK Logo"
               width="48"
               height="48"
@@ -56,7 +57,7 @@ export default function Footer({ onOpenPrivacy, onOpenTerms, onOpenCookies }: Fo
             </div>
           </div>
           <p className="text-xs font-serif italic text-left leading-relaxed text-tawerna-cream">
-            Stanica Wodna PTTK pod nowym zarządem od 4 kwietnia 2025 roku. Oferujemy noclegi w odnowionych domkach letniskowych z aneksami kuchennymi i prywatnymi łazienkami. Do dyspozycji gości przygotowaliśmy trawiaste pole namiotowe, prywatne pomosty, spływy kajakowe oraz przytulną tawernę z wyśmienitym jedzeniem.
+            {STRONA.stopka.opis}
           </p>
         </div>
 
@@ -65,11 +66,9 @@ export default function Footer({ onOpenPrivacy, onOpenTerms, onOpenCookies }: Fo
           <h4 className="font-display text-xs font-bold uppercase tracking-wider text-tawerna-gold">Szybkie linki</h4>
           <div className="flex flex-col gap-2 text-xs">
             <a href="#o-nas" className="hover:text-tawerna-gold transition">O nas & Nowy Zarząd</a>
-            <a href="#domki" className="hover:text-tawerna-gold transition">Domki & Kemping</a>
-            <a href="#atrakcje" className="hover:text-tawerna-gold transition">Atrakcje & Spływy</a>
+            <a href="#zarezerwuj" className="hover:text-tawerna-gold transition">Domki & Rezerwacja</a>
             <a href="#tawerna" className="hover:text-tawerna-gold transition">Tawerna Gastronomia</a>
-            <a href="#kalkulator" className="hover:text-tawerna-gold transition">Kalkulator wyceny</a>
-            <a href="#kontakt" className="hover:text-tawerna-gold transition">Kontakt i FAQ</a>
+            <a href="#kontakt" className="hover:text-tawerna-gold transition">Kontakt</a>
             <a 
               href="regulamin.html" 
               onClick={handleTermsClick}
@@ -100,15 +99,15 @@ export default function Footer({ onOpenPrivacy, onOpenTerms, onOpenCookies }: Fo
           <div className="flex flex-col gap-3 text-xs font-serif">
             <div className="flex items-center gap-2">
               <MapPin className="w-4 h-4 text-tawerna-gold flex-shrink-0" />
-              <span>Zbrzyca 17, Swornegacie 89-608</span>
+              <span>{USTAWIENIA.adres}</span>
             </div>
             <div className="flex items-center gap-2">
               <Phone className="w-4 h-4 text-tawerna-gold flex-shrink-0" />
-              <a href="tel:+48798550017" className="hover:text-tawerna-gold transition font-sans font-bold">798 550 017</a>
+              <a href={`tel:${USTAWIENIA.telefonLink}`} className="hover:text-tawerna-gold transition font-sans font-bold">{USTAWIENIA.telefon}</a>
             </div>
             <div className="flex items-center gap-2">
               <Mail className="w-4 h-4 text-tawerna-gold flex-shrink-0" />
-              <a href="mailto:pttkswornegacie@gmail.com" className="hover:text-tawerna-gold transition">pttkswornegacie@gmail.com</a>
+              <a href={`mailto:${USTAWIENIA.email}`} className="hover:text-tawerna-gold transition">{USTAWIENIA.email}</a>
             </div>
           </div>
 

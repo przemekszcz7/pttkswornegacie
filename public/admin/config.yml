@@ -1,0 +1,338 @@
+# Panel administracyjny Decap CMS – dostępny pod adresem https://pttkswornegacie.pl/admin/
+# WAŻNE: w linii 'repo' wpisz swój login GitHub i nazwę repozytorium, np. jankowalski/pttkswornegacie
+backend:
+  name: github
+  repo: TWOJ_LOGIN_GITHUB/NAZWA_REPOZYTORIUM
+  branch: main
+  base_url: https://api.netlify.com
+  auth_endpoint: auth
+locale: pl
+site_url: https://pttkswornegacie.pl
+display_url: https://pttkswornegacie.pl
+media_folder: public/uploads
+public_folder: /uploads
+collections:
+- name: strona
+  label: Strona internetowa
+  files:
+  - name: domki
+    label: '🏠 Domki (19 modułów: opisy, ceny, zdjęcia, kalendarze)'
+    file: src/content/domki.json
+    format: json
+    fields:
+    - name: domki
+      label: Domki
+      widget: list
+      label_singular: domek
+      summary: '{{fields.numer}}. {{fields.nazwa}}'
+      fields:
+      - name: numer
+        label: Numer domku (na mapce i w przyciskach)
+        widget: number
+        value_type: int
+        min: 1
+      - name: nazwa
+        label: Nazwa domku
+        widget: string
+      - name: badge
+        label: Plakietka (np. DLA 4 OSÓB)
+        widget: string
+      - name: podtytul
+        label: Krótki podtytuł
+        widget: string
+      - name: cena
+        label: Cena za dobę w zł (0 = „zapytaj o cenę”)
+        widget: number
+        value_type: int
+        min: 0
+      - name: opis
+        label: Opis
+        widget: text
+      - name: atuty
+        label: Atuty domku
+        widget: list
+        label_singular: atut
+        fields:
+        - name: tekst
+          label: Atut
+          widget: string
+      - name: calendarId
+        label: ID kalendarza Google (puste = brak)
+        widget: string
+        required: false
+        hint: Zostaw puste, jeśli domek nie ma jeszcze kalendarza – wtedy wszystkie terminy są wolne.
+      - name: zdjecia
+        label: Zdjęcia (do 8)
+        widget: list
+        label_singular: zdjęcie
+        max: 8
+        summary: '{{fields.alt}}'
+        fields:
+        - name: image
+          label: Zdjęcie
+          widget: image
+        - name: alt
+          label: Krótki opis zdjęcia
+          widget: string
+          required: false
+  - name: ustawienia
+    label: '⚙️ Ustawienia: kontakt, e-mail, podziękowanie'
+    file: src/content/ustawienia.json
+    format: json
+    fields:
+    - name: emailTo
+      label: Adres e-mail, na który mają przychodzić zapytania
+      widget: string
+    - name: telefon
+      label: Telefon (jak ma się wyświetlać)
+      widget: string
+    - name: telefonLink
+      label: Telefon do kliknięcia (np. +48798550017)
+      widget: string
+    - name: email
+      label: E-mail kontaktowy (wyświetlany na stronie)
+      widget: string
+    - name: adres
+      label: Adres
+      widget: string
+    - name: facebook
+      label: Link do Facebooka
+      widget: string
+    - name: logo
+      label: Logo
+      widget: image
+    - name: dziekujeTytul
+      label: Ekran po wysłaniu zapytania – nagłówek
+      widget: string
+    - name: dziekujeTekst
+      label: Ekran po wysłaniu zapytania – tekst
+      widget: text
+    - name: dziekujeGuzik
+      label: Ekran po wysłaniu zapytania – napis na przycisku
+      widget: string
+    - name: emailjsServiceId
+      label: EmailJS – Service ID
+      widget: string
+      required: false
+      hint: Patrz plik ADMIN-INSTRUKCJA.md
+    - name: emailjsPublicKey
+      label: EmailJS – Public Key
+      widget: string
+      required: false
+    - name: emailjsTemplateOwnerId
+      label: EmailJS – Template ID (wiadomość do obiektu)
+      widget: string
+      required: false
+    - name: emailjsTemplateClientId
+      label: EmailJS – Template ID (kopia dla klienta)
+      widget: string
+      required: false
+  - name: glowna
+    label: 📝 Teksty strony głównej
+    file: src/content/strona.json
+    format: json
+    fields:
+    - name: hero
+      label: Góra strony (hero)
+      widget: object
+      fields:
+      - name: zdjecie
+        label: Zdjęcie w tle
+        widget: image
+      - name: tytul
+        label: Tytuł
+        widget: string
+      - name: podtytul
+        label: Podtytuł
+        widget: string
+      - name: opis
+        label: Opis
+        widget: text
+      - name: przyciskRezerwuj
+        label: 'Przycisk: rezerwacja'
+        widget: string
+      - name: przyciskMenu
+        label: 'Przycisk: menu'
+        widget: string
+      - name: przyciskTelefon
+        label: 'Przycisk: telefon (tekst przed numerem)'
+        widget: string
+    - name: onas
+      label: O nas
+      widget: object
+      fields:
+      - name: etykieta
+        label: Mała etykieta
+        widget: string
+      - name: tytul
+        label: Tytuł
+        widget: string
+      - name: podtytul
+        label: Podtytuł
+        widget: string
+      - name: cytat
+        label: Cytat
+        widget: text
+      - name: tekst
+        label: Tekst
+        widget: text
+      - name: zdjecie
+        label: Zdjęcie
+        widget: image
+      - name: atuty
+        label: Cztery atuty
+        widget: list
+        label_singular: atut
+        summary: '{{fields.tytul}}'
+        fields:
+        - name: tytul
+          label: Tytuł
+          widget: string
+        - name: opis
+          label: Opis
+          widget: string
+      - name: galeriaTytul
+        label: Tytuł galerii
+        widget: string
+      - name: galeria
+        label: Galeria „O nas” (do 8 zdjęć)
+        widget: list
+        max: 8
+        label_singular: zdjęcie
+        summary: '{{fields.alt}}'
+        fields:
+        - name: image
+          label: Zdjęcie
+          widget: image
+        - name: alt
+          label: Opis zdjęcia
+          widget: string
+          required: false
+    - name: rezerwacja
+      label: Sekcja rezerwacji i mapka
+      widget: object
+      fields:
+      - name: etykieta
+        label: Mała etykieta
+        widget: string
+      - name: tytul
+        label: Tytuł
+        widget: string
+      - name: opis
+        label: Opis
+        widget: text
+      - name: info
+        label: Informacja w zielonej plakietce
+        widget: string
+      - name: mapaTytul
+        label: Tytuł nad mapką
+        widget: string
+      - name: mapaOpis
+        label: Opis nad mapką
+        widget: string
+      - name: mapaZdjecie
+        label: Zdjęcie mapki domków
+        widget: image
+      - name: mapaAlt
+        label: Opis mapki (dla niewidomych)
+        widget: string
+      - name: nawigacjaTytul
+        label: Napis nad numerami domków
+        widget: string
+    - name: tawerna
+      label: Tawerna
+      widget: object
+      fields:
+      - name: zdjecie
+        label: Zdjęcie
+        widget: image
+      - name: etykieta
+        label: Mała etykieta
+        widget: string
+      - name: tytul
+        label: Tytuł
+        widget: string
+      - name: podtytul
+        label: Podtytuł
+        widget: string
+      - name: opis
+        label: Opis
+        widget: text
+      - name: menuEtykieta
+        label: Menu – etykieta
+        widget: string
+      - name: menuTytul
+        label: Menu – tytuł
+        widget: string
+      - name: menuStopka
+        label: Menu – informacja na dole
+        widget: text
+    - name: kontakt
+      label: Kontakt
+      widget: object
+      fields:
+      - name: etykieta
+        label: Mała etykieta
+        widget: string
+      - name: tytul
+        label: Tytuł
+        widget: string
+      - name: biuro
+        label: Nazwa biura
+        widget: string
+      - name: naglowek
+        label: Nagłówek
+        widget: string
+      - name: opis
+        label: Opis
+        widget: text
+      - name: godziny
+        label: Godziny otwarcia / informacja
+        widget: text
+      - name: mapaEtykieta
+        label: Mapa – etykieta
+        widget: string
+      - name: mapaTytul
+        label: Mapa – tytuł
+        widget: string
+    - name: stopka
+      label: Stopka
+      widget: object
+      fields:
+      - name: opis
+        label: Opis w stopce
+        widget: text
+  - name: menu
+    label: 🍽️ Menu Tawerny
+    file: src/content/menu.json
+    format: json
+    fields:
+    - name: sekcje
+      label: Sekcje menu
+      widget: list
+      label_singular: sekcję
+      summary: '{{fields.tytul}}'
+      fields:
+      - name: tytul
+        label: Nazwa sekcji
+        widget: string
+      - name: pozycje
+        label: Pozycje
+        widget: list
+        label_singular: pozycję
+        summary: '{{fields.nazwa}} – {{fields.cena}}'
+        fields:
+        - name: nazwa
+          label: Nazwa dania
+          widget: string
+        - name: cena
+          label: Cena (np. 18 zł)
+          widget: string
+        - name: opis
+          label: Opis
+          widget: text
+          required: false
+        - name: etykieta
+          label: Plakietka (np. Klasyk)
+          widget: string
+          required: false

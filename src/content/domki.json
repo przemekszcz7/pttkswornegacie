@@ -1,0 +1,1087 @@
+{
+  "domki": [
+    {
+      "numer": 1,
+      "nazwa": "Domek Dwuosobowy",
+      "badge": "DLA 2 OSÓB",
+      "podtytul": "Klimatyczna, drewniana przystań idealna dla par",
+      "cena": 180,
+      "opis": "Przytulne wnętrze pachnące sosnowym lasem. Domek wyposażony jest w prywatną łazienkę z ciepłą wodą, w pełni sprawny aneks kuchenny z lodówką i płytą grzewczą, wygodne łoże małżeńskie oraz zadaszony taras z meblami ogrodowymi i prywatnym grillem.",
+      "atuty": [
+        {
+          "tekst": "Łoże małżeńskie"
+        },
+        {
+          "tekst": "Aneks kuchenny"
+        },
+        {
+          "tekst": "Łazienka z prysznicem"
+        },
+        {
+          "tekst": "Taras i grill"
+        }
+      ],
+      "calendarId": "3456c3102e164848b8c2bced2fe5e7e8af58e2d8ee0639e01a4de2969ac9cb22@group.calendar.google.com",
+      "zdjecia": [
+        {
+          "image": "https://i.ibb.co/rfFNFkdn/645652060-122175493232823864-2357191817385338388-n.jpg",
+          "alt": "Zdjęcie 1"
+        },
+        {
+          "image": "/placeholders/foto-2.svg",
+          "alt": "Zdjęcie 2"
+        },
+        {
+          "image": "/placeholders/foto-3.svg",
+          "alt": "Zdjęcie 3"
+        },
+        {
+          "image": "/placeholders/foto-4.svg",
+          "alt": "Zdjęcie 4"
+        },
+        {
+          "image": "/placeholders/foto-5.svg",
+          "alt": "Zdjęcie 5"
+        },
+        {
+          "image": "/placeholders/foto-6.svg",
+          "alt": "Zdjęcie 6"
+        },
+        {
+          "image": "/placeholders/foto-7.svg",
+          "alt": "Zdjęcie 7"
+        },
+        {
+          "image": "/placeholders/foto-8.svg",
+          "alt": "Zdjęcie 8"
+        }
+      ]
+    },
+    {
+      "numer": 2,
+      "nazwa": "Domek Trzyosobowy",
+      "badge": "DLA 3 OSÓB (STANDARD)",
+      "podtytul": "Komfortowy wypoczynek dla małej rodziny lub przyjaciół",
+      "cena": 220,
+      "opis": "Szeroki, rodzinny domek letniskowy z pełnym węzłem sanitarnym (ciepła woda, prysznic, WC) oraz w pełni zaopatrzoną kuchnią. W środku znajduje się jedno łóżko małżeńskie (dwuosobowe) oraz jedno łóżko pojedyncze. Przy wejściu duży zadaszony taras i meble wypoczynkowe.",
+      "atuty": [
+        {
+          "tekst": "Łóżko 2-os. + łóżko 1-os."
+        },
+        {
+          "tekst": "W pełni wyposażona kuchnia"
+        },
+        {
+          "tekst": "Łazienka z prysznicem"
+        },
+        {
+          "tekst": "Drewniany, duży taras"
+        }
+      ],
+      "calendarId": "4b40e3b43b8f637532c2e3b13452ba080ac4ddc7e46b7e090dd35bcd088602b7@group.calendar.google.com",
+      "zdjecia": [
+        {
+          "image": "https://i.ibb.co/q3P07dQS/646531341-122175689648823864-7407450498153030862-n.jpg",
+          "alt": "Zdjęcie 1"
+        },
+        {
+          "image": "/placeholders/foto-2.svg",
+          "alt": "Zdjęcie 2"
+        },
+        {
+          "image": "/placeholders/foto-3.svg",
+          "alt": "Zdjęcie 3"
+        },
+        {
+          "image": "/placeholders/foto-4.svg",
+          "alt": "Zdjęcie 4"
+        },
+        {
+          "image": "/placeholders/foto-5.svg",
+          "alt": "Zdjęcie 5"
+        },
+        {
+          "image": "/placeholders/foto-6.svg",
+          "alt": "Zdjęcie 6"
+        },
+        {
+          "image": "/placeholders/foto-7.svg",
+          "alt": "Zdjęcie 7"
+        },
+        {
+          "image": "/placeholders/foto-8.svg",
+          "alt": "Zdjęcie 8"
+        }
+      ]
+    },
+    {
+      "numer": 3,
+      "nazwa": "Domek Trzyosobowy Premium",
+      "badge": "DLA 3 OSÓB (WIDOKOWY)",
+      "podtytul": "Wyjątkowe położenie tuż nad brzegiem rzeki Zbrzycy",
+      "cena": 240,
+      "opis": "Najchętniej wybierany domek położony najbliżej nurtu wody i pomostu wędkarskiego. Oferuje sielankowy, uspokajający widok na rzekę, śpiew ptaków bezpośrednio z tarasu, luksusowy aneks kuchenny, prywatny węzeł sanitarny z ciepłą wodą i grill.",
+      "atuty": [
+        {
+          "tekst": "Bezpośrednio przy rzece"
+        },
+        {
+          "tekst": "Widok z tarasu na wodę"
+        },
+        {
+          "tekst": "Aneks kuchenny + Łazienka"
+        },
+        {
+          "tekst": "Najcichsza leśna strefa"
+        }
+      ],
+      "calendarId": "06e0dad49e31f1bcfb7eb83aa8df07cb71f35787747d99a56bb4c0e883c1986d@group.calendar.google.com",
+      "zdjecia": [
+        {
+          "image": "https://i.ibb.co/HpzPyBF7/646397278-122175493676823864-3970029122686148013-n.jpg",
+          "alt": "Zdjęcie 1"
+        },
+        {
+          "image": "/placeholders/foto-2.svg",
+          "alt": "Zdjęcie 2"
+        },
+        {
+          "image": "/placeholders/foto-3.svg",
+          "alt": "Zdjęcie 3"
+        },
+        {
+          "image": "/placeholders/foto-4.svg",
+          "alt": "Zdjęcie 4"
+        },
+        {
+          "image": "/placeholders/foto-5.svg",
+          "alt": "Zdjęcie 5"
+        },
+        {
+          "image": "/placeholders/foto-6.svg",
+          "alt": "Zdjęcie 6"
+        },
+        {
+          "image": "/placeholders/foto-7.svg",
+          "alt": "Zdjęcie 7"
+        },
+        {
+          "image": "/placeholders/foto-8.svg",
+          "alt": "Zdjęcie 8"
+        }
+      ]
+    },
+    {
+      "numer": 4,
+      "nazwa": "Domek nr 4",
+      "badge": "DLA ? OSÓB",
+      "podtytul": "Krótki opis domku – uzupełnij w panelu",
+      "cena": 0,
+      "opis": "Opis domku do uzupełnienia w panelu administracyjnym (Domki → ten domek → Opis).",
+      "atuty": [
+        {
+          "tekst": "Atut domku 1"
+        },
+        {
+          "tekst": "Atut domku 2"
+        },
+        {
+          "tekst": "Atut domku 3"
+        },
+        {
+          "tekst": "Atut domku 4"
+        }
+      ],
+      "calendarId": "",
+      "zdjecia": [
+        {
+          "image": "/placeholders/foto-1.svg",
+          "alt": "Zdjęcie 1"
+        },
+        {
+          "image": "/placeholders/foto-2.svg",
+          "alt": "Zdjęcie 2"
+        },
+        {
+          "image": "/placeholders/foto-3.svg",
+          "alt": "Zdjęcie 3"
+        },
+        {
+          "image": "/placeholders/foto-4.svg",
+          "alt": "Zdjęcie 4"
+        },
+        {
+          "image": "/placeholders/foto-5.svg",
+          "alt": "Zdjęcie 5"
+        },
+        {
+          "image": "/placeholders/foto-6.svg",
+          "alt": "Zdjęcie 6"
+        },
+        {
+          "image": "/placeholders/foto-7.svg",
+          "alt": "Zdjęcie 7"
+        },
+        {
+          "image": "/placeholders/foto-8.svg",
+          "alt": "Zdjęcie 8"
+        }
+      ]
+    },
+    {
+      "numer": 5,
+      "nazwa": "Domek nr 5",
+      "badge": "DLA ? OSÓB",
+      "podtytul": "Krótki opis domku – uzupełnij w panelu",
+      "cena": 0,
+      "opis": "Opis domku do uzupełnienia w panelu administracyjnym (Domki → ten domek → Opis).",
+      "atuty": [
+        {
+          "tekst": "Atut domku 1"
+        },
+        {
+          "tekst": "Atut domku 2"
+        },
+        {
+          "tekst": "Atut domku 3"
+        },
+        {
+          "tekst": "Atut domku 4"
+        }
+      ],
+      "calendarId": "",
+      "zdjecia": [
+        {
+          "image": "/placeholders/foto-1.svg",
+          "alt": "Zdjęcie 1"
+        },
+        {
+          "image": "/placeholders/foto-2.svg",
+          "alt": "Zdjęcie 2"
+        },
+        {
+          "image": "/placeholders/foto-3.svg",
+          "alt": "Zdjęcie 3"
+        },
+        {
+          "image": "/placeholders/foto-4.svg",
+          "alt": "Zdjęcie 4"
+        },
+        {
+          "image": "/placeholders/foto-5.svg",
+          "alt": "Zdjęcie 5"
+        },
+        {
+          "image": "/placeholders/foto-6.svg",
+          "alt": "Zdjęcie 6"
+        },
+        {
+          "image": "/placeholders/foto-7.svg",
+          "alt": "Zdjęcie 7"
+        },
+        {
+          "image": "/placeholders/foto-8.svg",
+          "alt": "Zdjęcie 8"
+        }
+      ]
+    },
+    {
+      "numer": 6,
+      "nazwa": "Domek nr 6",
+      "badge": "DLA ? OSÓB",
+      "podtytul": "Krótki opis domku – uzupełnij w panelu",
+      "cena": 0,
+      "opis": "Opis domku do uzupełnienia w panelu administracyjnym (Domki → ten domek → Opis).",
+      "atuty": [
+        {
+          "tekst": "Atut domku 1"
+        },
+        {
+          "tekst": "Atut domku 2"
+        },
+        {
+          "tekst": "Atut domku 3"
+        },
+        {
+          "tekst": "Atut domku 4"
+        }
+      ],
+      "calendarId": "",
+      "zdjecia": [
+        {
+          "image": "/placeholders/foto-1.svg",
+          "alt": "Zdjęcie 1"
+        },
+        {
+          "image": "/placeholders/foto-2.svg",
+          "alt": "Zdjęcie 2"
+        },
+        {
+          "image": "/placeholders/foto-3.svg",
+          "alt": "Zdjęcie 3"
+        },
+        {
+          "image": "/placeholders/foto-4.svg",
+          "alt": "Zdjęcie 4"
+        },
+        {
+          "image": "/placeholders/foto-5.svg",
+          "alt": "Zdjęcie 5"
+        },
+        {
+          "image": "/placeholders/foto-6.svg",
+          "alt": "Zdjęcie 6"
+        },
+        {
+          "image": "/placeholders/foto-7.svg",
+          "alt": "Zdjęcie 7"
+        },
+        {
+          "image": "/placeholders/foto-8.svg",
+          "alt": "Zdjęcie 8"
+        }
+      ]
+    },
+    {
+      "numer": 7,
+      "nazwa": "Domek nr 7",
+      "badge": "DLA ? OSÓB",
+      "podtytul": "Krótki opis domku – uzupełnij w panelu",
+      "cena": 0,
+      "opis": "Opis domku do uzupełnienia w panelu administracyjnym (Domki → ten domek → Opis).",
+      "atuty": [
+        {
+          "tekst": "Atut domku 1"
+        },
+        {
+          "tekst": "Atut domku 2"
+        },
+        {
+          "tekst": "Atut domku 3"
+        },
+        {
+          "tekst": "Atut domku 4"
+        }
+      ],
+      "calendarId": "",
+      "zdjecia": [
+        {
+          "image": "/placeholders/foto-1.svg",
+          "alt": "Zdjęcie 1"
+        },
+        {
+          "image": "/placeholders/foto-2.svg",
+          "alt": "Zdjęcie 2"
+        },
+        {
+          "image": "/placeholders/foto-3.svg",
+          "alt": "Zdjęcie 3"
+        },
+        {
+          "image": "/placeholders/foto-4.svg",
+          "alt": "Zdjęcie 4"
+        },
+        {
+          "image": "/placeholders/foto-5.svg",
+          "alt": "Zdjęcie 5"
+        },
+        {
+          "image": "/placeholders/foto-6.svg",
+          "alt": "Zdjęcie 6"
+        },
+        {
+          "image": "/placeholders/foto-7.svg",
+          "alt": "Zdjęcie 7"
+        },
+        {
+          "image": "/placeholders/foto-8.svg",
+          "alt": "Zdjęcie 8"
+        }
+      ]
+    },
+    {
+      "numer": 8,
+      "nazwa": "Domek nr 8",
+      "badge": "DLA ? OSÓB",
+      "podtytul": "Krótki opis domku – uzupełnij w panelu",
+      "cena": 0,
+      "opis": "Opis domku do uzupełnienia w panelu administracyjnym (Domki → ten domek → Opis).",
+      "atuty": [
+        {
+          "tekst": "Atut domku 1"
+        },
+        {
+          "tekst": "Atut domku 2"
+        },
+        {
+          "tekst": "Atut domku 3"
+        },
+        {
+          "tekst": "Atut domku 4"
+        }
+      ],
+      "calendarId": "",
+      "zdjecia": [
+        {
+          "image": "/placeholders/foto-1.svg",
+          "alt": "Zdjęcie 1"
+        },
+        {
+          "image": "/placeholders/foto-2.svg",
+          "alt": "Zdjęcie 2"
+        },
+        {
+          "image": "/placeholders/foto-3.svg",
+          "alt": "Zdjęcie 3"
+        },
+        {
+          "image": "/placeholders/foto-4.svg",
+          "alt": "Zdjęcie 4"
+        },
+        {
+          "image": "/placeholders/foto-5.svg",
+          "alt": "Zdjęcie 5"
+        },
+        {
+          "image": "/placeholders/foto-6.svg",
+          "alt": "Zdjęcie 6"
+        },
+        {
+          "image": "/placeholders/foto-7.svg",
+          "alt": "Zdjęcie 7"
+        },
+        {
+          "image": "/placeholders/foto-8.svg",
+          "alt": "Zdjęcie 8"
+        }
+      ]
+    },
+    {
+      "numer": 9,
+      "nazwa": "Domek nr 9",
+      "badge": "DLA ? OSÓB",
+      "podtytul": "Krótki opis domku – uzupełnij w panelu",
+      "cena": 0,
+      "opis": "Opis domku do uzupełnienia w panelu administracyjnym (Domki → ten domek → Opis).",
+      "atuty": [
+        {
+          "tekst": "Atut domku 1"
+        },
+        {
+          "tekst": "Atut domku 2"
+        },
+        {
+          "tekst": "Atut domku 3"
+        },
+        {
+          "tekst": "Atut domku 4"
+        }
+      ],
+      "calendarId": "",
+      "zdjecia": [
+        {
+          "image": "/placeholders/foto-1.svg",
+          "alt": "Zdjęcie 1"
+        },
+        {
+          "image": "/placeholders/foto-2.svg",
+          "alt": "Zdjęcie 2"
+        },
+        {
+          "image": "/placeholders/foto-3.svg",
+          "alt": "Zdjęcie 3"
+        },
+        {
+          "image": "/placeholders/foto-4.svg",
+          "alt": "Zdjęcie 4"
+        },
+        {
+          "image": "/placeholders/foto-5.svg",
+          "alt": "Zdjęcie 5"
+        },
+        {
+          "image": "/placeholders/foto-6.svg",
+          "alt": "Zdjęcie 6"
+        },
+        {
+          "image": "/placeholders/foto-7.svg",
+          "alt": "Zdjęcie 7"
+        },
+        {
+          "image": "/placeholders/foto-8.svg",
+          "alt": "Zdjęcie 8"
+        }
+      ]
+    },
+    {
+      "numer": 10,
+      "nazwa": "Domek nr 10",
+      "badge": "DLA ? OSÓB",
+      "podtytul": "Krótki opis domku – uzupełnij w panelu",
+      "cena": 0,
+      "opis": "Opis domku do uzupełnienia w panelu administracyjnym (Domki → ten domek → Opis).",
+      "atuty": [
+        {
+          "tekst": "Atut domku 1"
+        },
+        {
+          "tekst": "Atut domku 2"
+        },
+        {
+          "tekst": "Atut domku 3"
+        },
+        {
+          "tekst": "Atut domku 4"
+        }
+      ],
+      "calendarId": "",
+      "zdjecia": [
+        {
+          "image": "/placeholders/foto-1.svg",
+          "alt": "Zdjęcie 1"
+        },
+        {
+          "image": "/placeholders/foto-2.svg",
+          "alt": "Zdjęcie 2"
+        },
+        {
+          "image": "/placeholders/foto-3.svg",
+          "alt": "Zdjęcie 3"
+        },
+        {
+          "image": "/placeholders/foto-4.svg",
+          "alt": "Zdjęcie 4"
+        },
+        {
+          "image": "/placeholders/foto-5.svg",
+          "alt": "Zdjęcie 5"
+        },
+        {
+          "image": "/placeholders/foto-6.svg",
+          "alt": "Zdjęcie 6"
+        },
+        {
+          "image": "/placeholders/foto-7.svg",
+          "alt": "Zdjęcie 7"
+        },
+        {
+          "image": "/placeholders/foto-8.svg",
+          "alt": "Zdjęcie 8"
+        }
+      ]
+    },
+    {
+      "numer": 11,
+      "nazwa": "Domek nr 11",
+      "badge": "DLA ? OSÓB",
+      "podtytul": "Krótki opis domku – uzupełnij w panelu",
+      "cena": 0,
+      "opis": "Opis domku do uzupełnienia w panelu administracyjnym (Domki → ten domek → Opis).",
+      "atuty": [
+        {
+          "tekst": "Atut domku 1"
+        },
+        {
+          "tekst": "Atut domku 2"
+        },
+        {
+          "tekst": "Atut domku 3"
+        },
+        {
+          "tekst": "Atut domku 4"
+        }
+      ],
+      "calendarId": "",
+      "zdjecia": [
+        {
+          "image": "/placeholders/foto-1.svg",
+          "alt": "Zdjęcie 1"
+        },
+        {
+          "image": "/placeholders/foto-2.svg",
+          "alt": "Zdjęcie 2"
+        },
+        {
+          "image": "/placeholders/foto-3.svg",
+          "alt": "Zdjęcie 3"
+        },
+        {
+          "image": "/placeholders/foto-4.svg",
+          "alt": "Zdjęcie 4"
+        },
+        {
+          "image": "/placeholders/foto-5.svg",
+          "alt": "Zdjęcie 5"
+        },
+        {
+          "image": "/placeholders/foto-6.svg",
+          "alt": "Zdjęcie 6"
+        },
+        {
+          "image": "/placeholders/foto-7.svg",
+          "alt": "Zdjęcie 7"
+        },
+        {
+          "image": "/placeholders/foto-8.svg",
+          "alt": "Zdjęcie 8"
+        }
+      ]
+    },
+    {
+      "numer": 12,
+      "nazwa": "Domek nr 12",
+      "badge": "DLA ? OSÓB",
+      "podtytul": "Krótki opis domku – uzupełnij w panelu",
+      "cena": 0,
+      "opis": "Opis domku do uzupełnienia w panelu administracyjnym (Domki → ten domek → Opis).",
+      "atuty": [
+        {
+          "tekst": "Atut domku 1"
+        },
+        {
+          "tekst": "Atut domku 2"
+        },
+        {
+          "tekst": "Atut domku 3"
+        },
+        {
+          "tekst": "Atut domku 4"
+        }
+      ],
+      "calendarId": "",
+      "zdjecia": [
+        {
+          "image": "/placeholders/foto-1.svg",
+          "alt": "Zdjęcie 1"
+        },
+        {
+          "image": "/placeholders/foto-2.svg",
+          "alt": "Zdjęcie 2"
+        },
+        {
+          "image": "/placeholders/foto-3.svg",
+          "alt": "Zdjęcie 3"
+        },
+        {
+          "image": "/placeholders/foto-4.svg",
+          "alt": "Zdjęcie 4"
+        },
+        {
+          "image": "/placeholders/foto-5.svg",
+          "alt": "Zdjęcie 5"
+        },
+        {
+          "image": "/placeholders/foto-6.svg",
+          "alt": "Zdjęcie 6"
+        },
+        {
+          "image": "/placeholders/foto-7.svg",
+          "alt": "Zdjęcie 7"
+        },
+        {
+          "image": "/placeholders/foto-8.svg",
+          "alt": "Zdjęcie 8"
+        }
+      ]
+    },
+    {
+      "numer": 13,
+      "nazwa": "Domek nr 13",
+      "badge": "DLA ? OSÓB",
+      "podtytul": "Krótki opis domku – uzupełnij w panelu",
+      "cena": 0,
+      "opis": "Opis domku do uzupełnienia w panelu administracyjnym (Domki → ten domek → Opis).",
+      "atuty": [
+        {
+          "tekst": "Atut domku 1"
+        },
+        {
+          "tekst": "Atut domku 2"
+        },
+        {
+          "tekst": "Atut domku 3"
+        },
+        {
+          "tekst": "Atut domku 4"
+        }
+      ],
+      "calendarId": "",
+      "zdjecia": [
+        {
+          "image": "/placeholders/foto-1.svg",
+          "alt": "Zdjęcie 1"
+        },
+        {
+          "image": "/placeholders/foto-2.svg",
+          "alt": "Zdjęcie 2"
+        },
+        {
+          "image": "/placeholders/foto-3.svg",
+          "alt": "Zdjęcie 3"
+        },
+        {
+          "image": "/placeholders/foto-4.svg",
+          "alt": "Zdjęcie 4"
+        },
+        {
+          "image": "/placeholders/foto-5.svg",
+          "alt": "Zdjęcie 5"
+        },
+        {
+          "image": "/placeholders/foto-6.svg",
+          "alt": "Zdjęcie 6"
+        },
+        {
+          "image": "/placeholders/foto-7.svg",
+          "alt": "Zdjęcie 7"
+        },
+        {
+          "image": "/placeholders/foto-8.svg",
+          "alt": "Zdjęcie 8"
+        }
+      ]
+    },
+    {
+      "numer": 14,
+      "nazwa": "Domek nr 14",
+      "badge": "DLA ? OSÓB",
+      "podtytul": "Krótki opis domku – uzupełnij w panelu",
+      "cena": 0,
+      "opis": "Opis domku do uzupełnienia w panelu administracyjnym (Domki → ten domek → Opis).",
+      "atuty": [
+        {
+          "tekst": "Atut domku 1"
+        },
+        {
+          "tekst": "Atut domku 2"
+        },
+        {
+          "tekst": "Atut domku 3"
+        },
+        {
+          "tekst": "Atut domku 4"
+        }
+      ],
+      "calendarId": "",
+      "zdjecia": [
+        {
+          "image": "/placeholders/foto-1.svg",
+          "alt": "Zdjęcie 1"
+        },
+        {
+          "image": "/placeholders/foto-2.svg",
+          "alt": "Zdjęcie 2"
+        },
+        {
+          "image": "/placeholders/foto-3.svg",
+          "alt": "Zdjęcie 3"
+        },
+        {
+          "image": "/placeholders/foto-4.svg",
+          "alt": "Zdjęcie 4"
+        },
+        {
+          "image": "/placeholders/foto-5.svg",
+          "alt": "Zdjęcie 5"
+        },
+        {
+          "image": "/placeholders/foto-6.svg",
+          "alt": "Zdjęcie 6"
+        },
+        {
+          "image": "/placeholders/foto-7.svg",
+          "alt": "Zdjęcie 7"
+        },
+        {
+          "image": "/placeholders/foto-8.svg",
+          "alt": "Zdjęcie 8"
+        }
+      ]
+    },
+    {
+      "numer": 15,
+      "nazwa": "Domek nr 15",
+      "badge": "DLA ? OSÓB",
+      "podtytul": "Krótki opis domku – uzupełnij w panelu",
+      "cena": 0,
+      "opis": "Opis domku do uzupełnienia w panelu administracyjnym (Domki → ten domek → Opis).",
+      "atuty": [
+        {
+          "tekst": "Atut domku 1"
+        },
+        {
+          "tekst": "Atut domku 2"
+        },
+        {
+          "tekst": "Atut domku 3"
+        },
+        {
+          "tekst": "Atut domku 4"
+        }
+      ],
+      "calendarId": "",
+      "zdjecia": [
+        {
+          "image": "/placeholders/foto-1.svg",
+          "alt": "Zdjęcie 1"
+        },
+        {
+          "image": "/placeholders/foto-2.svg",
+          "alt": "Zdjęcie 2"
+        },
+        {
+          "image": "/placeholders/foto-3.svg",
+          "alt": "Zdjęcie 3"
+        },
+        {
+          "image": "/placeholders/foto-4.svg",
+          "alt": "Zdjęcie 4"
+        },
+        {
+          "image": "/placeholders/foto-5.svg",
+          "alt": "Zdjęcie 5"
+        },
+        {
+          "image": "/placeholders/foto-6.svg",
+          "alt": "Zdjęcie 6"
+        },
+        {
+          "image": "/placeholders/foto-7.svg",
+          "alt": "Zdjęcie 7"
+        },
+        {
+          "image": "/placeholders/foto-8.svg",
+          "alt": "Zdjęcie 8"
+        }
+      ]
+    },
+    {
+      "numer": 16,
+      "nazwa": "Domek nr 16",
+      "badge": "DLA ? OSÓB",
+      "podtytul": "Krótki opis domku – uzupełnij w panelu",
+      "cena": 0,
+      "opis": "Opis domku do uzupełnienia w panelu administracyjnym (Domki → ten domek → Opis).",
+      "atuty": [
+        {
+          "tekst": "Atut domku 1"
+        },
+        {
+          "tekst": "Atut domku 2"
+        },
+        {
+          "tekst": "Atut domku 3"
+        },
+        {
+          "tekst": "Atut domku 4"
+        }
+      ],
+      "calendarId": "",
+      "zdjecia": [
+        {
+          "image": "/placeholders/foto-1.svg",
+          "alt": "Zdjęcie 1"
+        },
+        {
+          "image": "/placeholders/foto-2.svg",
+          "alt": "Zdjęcie 2"
+        },
+        {
+          "image": "/placeholders/foto-3.svg",
+          "alt": "Zdjęcie 3"
+        },
+        {
+          "image": "/placeholders/foto-4.svg",
+          "alt": "Zdjęcie 4"
+        },
+        {
+          "image": "/placeholders/foto-5.svg",
+          "alt": "Zdjęcie 5"
+        },
+        {
+          "image": "/placeholders/foto-6.svg",
+          "alt": "Zdjęcie 6"
+        },
+        {
+          "image": "/placeholders/foto-7.svg",
+          "alt": "Zdjęcie 7"
+        },
+        {
+          "image": "/placeholders/foto-8.svg",
+          "alt": "Zdjęcie 8"
+        }
+      ]
+    },
+    {
+      "numer": 17,
+      "nazwa": "Domek nr 17",
+      "badge": "DLA ? OSÓB",
+      "podtytul": "Krótki opis domku – uzupełnij w panelu",
+      "cena": 0,
+      "opis": "Opis domku do uzupełnienia w panelu administracyjnym (Domki → ten domek → Opis).",
+      "atuty": [
+        {
+          "tekst": "Atut domku 1"
+        },
+        {
+          "tekst": "Atut domku 2"
+        },
+        {
+          "tekst": "Atut domku 3"
+        },
+        {
+          "tekst": "Atut domku 4"
+        }
+      ],
+      "calendarId": "",
+      "zdjecia": [
+        {
+          "image": "/placeholders/foto-1.svg",
+          "alt": "Zdjęcie 1"
+        },
+        {
+          "image": "/placeholders/foto-2.svg",
+          "alt": "Zdjęcie 2"
+        },
+        {
+          "image": "/placeholders/foto-3.svg",
+          "alt": "Zdjęcie 3"
+        },
+        {
+          "image": "/placeholders/foto-4.svg",
+          "alt": "Zdjęcie 4"
+        },
+        {
+          "image": "/placeholders/foto-5.svg",
+          "alt": "Zdjęcie 5"
+        },
+        {
+          "image": "/placeholders/foto-6.svg",
+          "alt": "Zdjęcie 6"
+        },
+        {
+          "image": "/placeholders/foto-7.svg",
+          "alt": "Zdjęcie 7"
+        },
+        {
+          "image": "/placeholders/foto-8.svg",
+          "alt": "Zdjęcie 8"
+        }
+      ]
+    },
+    {
+      "numer": 18,
+      "nazwa": "Domek nr 18",
+      "badge": "DLA ? OSÓB",
+      "podtytul": "Krótki opis domku – uzupełnij w panelu",
+      "cena": 0,
+      "opis": "Opis domku do uzupełnienia w panelu administracyjnym (Domki → ten domek → Opis).",
+      "atuty": [
+        {
+          "tekst": "Atut domku 1"
+        },
+        {
+          "tekst": "Atut domku 2"
+        },
+        {
+          "tekst": "Atut domku 3"
+        },
+        {
+          "tekst": "Atut domku 4"
+        }
+      ],
+      "calendarId": "",
+      "zdjecia": [
+        {
+          "image": "/placeholders/foto-1.svg",
+          "alt": "Zdjęcie 1"
+        },
+        {
+          "image": "/placeholders/foto-2.svg",
+          "alt": "Zdjęcie 2"
+        },
+        {
+          "image": "/placeholders/foto-3.svg",
+          "alt": "Zdjęcie 3"
+        },
+        {
+          "image": "/placeholders/foto-4.svg",
+          "alt": "Zdjęcie 4"
+        },
+        {
+          "image": "/placeholders/foto-5.svg",
+          "alt": "Zdjęcie 5"
+        },
+        {
+          "image": "/placeholders/foto-6.svg",
+          "alt": "Zdjęcie 6"
+        },
+        {
+          "image": "/placeholders/foto-7.svg",
+          "alt": "Zdjęcie 7"
+        },
+        {
+          "image": "/placeholders/foto-8.svg",
+          "alt": "Zdjęcie 8"
+        }
+      ]
+    },
+    {
+      "numer": 19,
+      "nazwa": "Domek nr 19",
+      "badge": "DLA ? OSÓB",
+      "podtytul": "Krótki opis domku – uzupełnij w panelu",
+      "cena": 0,
+      "opis": "Opis domku do uzupełnienia w panelu administracyjnym (Domki → ten domek → Opis).",
+      "atuty": [
+        {
+          "tekst": "Atut domku 1"
+        },
+        {
+          "tekst": "Atut domku 2"
+        },
+        {
+          "tekst": "Atut domku 3"
+        },
+        {
+          "tekst": "Atut domku 4"
+        }
+      ],
+      "calendarId": "",
+      "zdjecia": [
+        {
+          "image": "/placeholders/foto-1.svg",
+          "alt": "Zdjęcie 1"
+        },
+        {
+          "image": "/placeholders/foto-2.svg",
+          "alt": "Zdjęcie 2"
+        },
+        {
+          "image": "/placeholders/foto-3.svg",
+          "alt": "Zdjęcie 3"
+        },
+        {
+          "image": "/placeholders/foto-4.svg",
+          "alt": "Zdjęcie 4"
+        },
+        {
+          "image": "/placeholders/foto-5.svg",
+          "alt": "Zdjęcie 5"
+        },
+        {
+          "image": "/placeholders/foto-6.svg",
+          "alt": "Zdjęcie 6"
+        },
+        {
+          "image": "/placeholders/foto-7.svg",
+          "alt": "Zdjęcie 7"
+        },
+        {
+          "image": "/placeholders/foto-8.svg",
+          "alt": "Zdjęcie 8"
+        }
+      ]
+    }
+  ]
+}

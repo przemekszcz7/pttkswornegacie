@@ -1,7 +1,9 @@
 import { useState } from 'react';
 import { Mail, Phone, MapPin, CheckCircle2, Copy } from 'lucide-react';
+import { STRONA, USTAWIENIA } from '../content';
 
 export default function ContactForm() {
+  const k = STRONA.kontakt;
   const [copiedText, setCopiedText] = useState<'phone' | 'email' | 'address' | null>(null);
 
   const handleCopy = (text: string, type: 'phone' | 'email' | 'address') => {
@@ -22,10 +24,10 @@ export default function ContactForm() {
         <div className="text-center mb-16">
           <div className="flex items-center justify-center gap-2 text-tawerna-gold mb-3">
             <MapPin className="w-5 h-5" />
-            <span className="font-display tracking-widest text-xs font-bold uppercase">Zapraszamy na Kaszuby</span>
+            <span className="font-display tracking-widest text-xs font-bold uppercase">{k.etykieta}</span>
           </div>
           <h2 className="font-display font-black text-3xl md:text-5xl text-tawerna-cream tracking-tight mb-4">
-            Kontakt i Lokalizacja
+            {k.tytul}
           </h2>
           <div className="w-24 h-1 bg-tawerna-gold mx-auto rounded-full"></div>
         </div>
@@ -36,10 +38,10 @@ export default function ContactForm() {
           {/* Column Left: Contact Info */}
           <div className="lg:col-span-5 flex flex-col justify-between bg-tawerna-wood/80 p-6 md:p-8 rounded-2xl border-2 border-tawerna-gold/20 shadow-xl">
             <div>
-              <span className="font-display text-xs uppercase font-bold tracking-widest text-tawerna-gold">Biuro Stanicy Swornegacie</span>
-              <h3 className="font-serif font-bold text-2xl md:text-3xl text-white mb-6">Jak się z nami skontaktować?</h3>
+              <span className="font-display text-xs uppercase font-bold tracking-widest text-tawerna-gold">{k.biuro}</span>
+              <h3 className="font-serif font-bold text-2xl md:text-3xl text-white mb-6">{k.naglowek}</h3>
               <p className="text-sm text-tawerna-sand mb-8 leading-relaxed font-serif italic text-left">
-                Szybki kontakt telefoniczny to u nas podstawa. Jeśli masz pytania o rezerwację lub spływy – śmiało dzwoń!
+                {k.opis}
               </p>
 
               {/* Contacts blocks */}
@@ -52,8 +54,8 @@ export default function ContactForm() {
                     </div>
                     <div className="flex flex-col text-left">
                       <span className="text-[10px] font-mono text-emerald-400 font-bold tracking-wider uppercase">ZADZWOŃ TERAZ</span>
-                      <a href="tel:+48798550017" className="font-sans font-black text-xl tracking-wider text-white hover:text-tawerna-gold transition">
-                        798 550 017
+                      <a href={`tel:${USTAWIENIA.telefonLink}`} className="font-sans font-black text-xl tracking-wider text-white hover:text-tawerna-gold transition">
+                        {USTAWIENIA.telefon}
                       </a>
                     </div>
                   </div>
@@ -67,13 +69,13 @@ export default function ContactForm() {
                     </div>
                     <div className="flex flex-col text-left">
                       <span className="text-[10px] font-mono text-tawerna-sand">WYŚLIJ E-MAIL</span>
-                      <a href="mailto:pttkswornegacie@gmail.com" className="font-sans font-semibold text-sm text-tawerna-cream hover:text-tawerna-gold transition break-all">
-                        pttkswornegacie@gmail.com
+                      <a href={`mailto:${USTAWIENIA.email}`} className="font-sans font-semibold text-sm text-tawerna-cream hover:text-tawerna-gold transition break-all">
+                        {USTAWIENIA.email}
                       </a>
                     </div>
                   </div>
                   <button
-                    onClick={() => handleCopy('pttkswornegacie@gmail.com', 'email')}
+                    onClick={() => handleCopy(USTAWIENIA.email, 'email')}
                     className="p-2 text-tawerna-sand hover:text-tawerna-gold rounded transition cursor-pointer"
                     title="Kopiuj email"
                   >
@@ -90,12 +92,12 @@ export default function ContactForm() {
                     <div className="flex flex-col text-left">
                       <span className="text-[10px] font-mono text-tawerna-sand">ADRES STANICY</span>
                       <p className="font-serif font-bold text-sm text-tawerna-cream leading-tight">
-                        Zbrzyca 17, Swornegacie 89-608
+                        {USTAWIENIA.adres}
                       </p>
                     </div>
                   </div>
                   <button
-                    onClick={() => handleCopy('Zbrzyca 17, Swornegacie 89-608', 'address')}
+                    onClick={() => handleCopy(USTAWIENIA.adres, 'address')}
                     className="p-2 text-tawerna-sand hover:text-tawerna-gold rounded transition cursor-pointer"
                     title="Kopiuj adres"
                   >
@@ -106,15 +108,15 @@ export default function ContactForm() {
             </div>
 
             <div className="mt-6 pt-4 border-t border-tawerna-gold/10 text-xs font-serif italic text-tawerna-sand text-left">
-              * Zapraszamy od poniedziałku do niedzieli. Recepcja i Tawerna są czynne od rana do późnego wieczora.
+              {k.godziny}
             </div>
           </div>
 
           {/* Column Right: Google Maps Map Frame */}
           <div className="lg:col-span-7 bg-[#1a0c06]/90 border-2 border-tawerna-gold/20 rounded-2xl p-6 shadow-xl flex flex-col justify-between">
             <div className="mb-4 text-left">
-              <span className="font-display text-xs uppercase font-bold tracking-widest text-tawerna-gold">Gdzie dokładnie jesteśmy?</span>
-              <h3 className="font-serif font-bold text-2xl text-tawerna-cream">Swornegacie nad rzeką Zbrzyca</h3>
+              <span className="font-display text-xs uppercase font-bold tracking-widest text-tawerna-gold">{k.mapaEtykieta}</span>
+              <h3 className="font-serif font-bold text-2xl text-tawerna-cream">{k.mapaTytul}</h3>
             </div>
             {/* Google map iframe wrapper formatted beautifully like framed wood art */}
             <div className="w-full h-full overflow-hidden rounded-xl border border-tawerna-gold/15 aspect-video relative min-h-[300px]">

@@ -1,0 +1,90 @@
+{
+  "hero": {
+    "zdjecie": "https://i.ibb.co/7d1VVg6g/612601370-122167983416823864-1256427580816765474-n.jpg",
+    "tytul": "Stanica Wodna",
+    "podtytul": "i Tawerna Swornegacie",
+    "opis": "Tradycyjny kaszubski urok, komfortowe drewniane domki i smaczna domowa kuchnia nad samą rzeką Zbrzyca.",
+    "przyciskRezerwuj": "Zarezerwuj nocleg",
+    "przyciskMenu": "Tawerna menu",
+    "przyciskTelefon": "Zadzwoń"
+  },
+  "onas": {
+    "etykieta": "Nowy Rozdział Od 2025 Roku",
+    "tytul": "Pod Nowym Zarządem",
+    "podtytul": "Serca Borów Tucholskich",
+    "cytat": "„Stanica Wodna PTTK w Swornegaciach od 4 kwietnia 2025 roku zyskała nowy oddech pod świeżym i pełnym pasji zarządem. Naszym celem jest połączenie kaszubskiego dziedzictwa z maksymalnym komfortem naszych Gości.”",
+    "tekst": "Położona przy samej malowniczej rzece Zbrzyca, u ujścia do Jeziora Witoczno, nasza stanica to wymarzone miejsce dla pasjonatów leśnej ciszy, wycieczek rowerowych, wędkarstwa i spływów kajakowych. Przygotowaliśmy dla Państwa w pełni zmodernizowane, pachnące świeżym lasem, drewniane domki, odnowione zaplecze sanitarne pola namiotowego oraz klimatyczną tawernę biesiadną tętniącą staropolskimi i kaszubskimi smakami.",
+    "zdjecie": "https://i.ibb.co/HpzPyBF7/646397278-122175493676823864-3970029122686148013-n.jpg",
+    "atuty": [
+      {
+        "tytul": "Przytulne domki",
+        "opis": "Prywatna łazienka z ciepłą wodą, aneks kuchenny, taras i grill."
+      },
+      {
+        "tytul": "Tawerna z klimatem",
+        "opis": "Pyszne domowe jedzenie, świeża smażona ryba i chłodne napoje."
+      },
+      {
+        "tytul": "Raj dla aktywnych",
+        "opis": "Wypożyczalnia kajaków na miejscu, rzeka Zbrzyca, pomosty i ogniska."
+      },
+      {
+        "tytul": "Cisza i spokój",
+        "opis": "Piękny las sosnowy, śpiew ptaków i bezpośredni kontakt z naturą."
+      }
+    ],
+    "galeriaTytul": "Zdjęcia Naszej Stanicy",
+    "galeria": [
+      {
+        "image": "https://i.ibb.co/rfFNFkdn/645652060-122175493232823864-2357191817385338388-n.jpg",
+        "alt": "Drewniane domki letniskowe"
+      },
+      {
+        "image": "https://i.ibb.co/HpzPyBF7/646397278-122175493676823864-3970029122686148013-n.jpg",
+        "alt": "Taras biesiadny Tawerny PTTK"
+      },
+      {
+        "image": "https://i.ibb.co/v4BX3GTg/647139236-122175689600823864-183148074851387107-n.jpg",
+        "alt": "Rustykalne wnętrze naszej Tawerny"
+      },
+      {
+        "image": "https://i.ibb.co/q3P07dQS/646531341-122175689648823864-7407450498153030862-n.jpg",
+        "alt": "Wnętrze domku – wyposażony aneks"
+      }
+    ]
+  },
+  "rezerwacja": {
+    "etykieta": "Prosty i szybki wybór",
+    "tytul": "Wybierz Domek i Zarezerwuj",
+    "opis": "Wybierz domek, zaznacz termin w kalendarzyku i kliknij „Wyślij zapytanie”. Odpowiemy mailowo w ciągu 24 godzin – to banalnie proste!",
+    "info": "Po wysłaniu zapytania dostaniesz na swój e-mail kopię podsumowania. Rezerwację potwierdzimy po sprawdzeniu dostępności terminu.",
+    "mapaTytul": "Gdzie stoi który domek?",
+    "mapaOpis": "Spójrz na mapkę, a potem wybierz domek poniżej.",
+    "mapaZdjecie": "/placeholders/mapa.svg",
+    "mapaAlt": "Mapka rozmieszczenia domków na terenie stanicy",
+    "nawigacjaTytul": "Przejdź od razu do domku:"
+  },
+  "tawerna": {
+    "zdjecie": "https://i.ibb.co/v4BX3GTg/647139236-122175689600823864-183148074851387107-n.jpg",
+    "etykieta": "Swojskie Zapachy i Klimat",
+    "tytul": "Tawerna z Gastronomią PTTK",
+    "podtytul": "Zimne napoje, rozgrzewające herbaty i domowe, sycące posiłki",
+    "opis": "Nasza nastrojowa Tawerna została stworzona, by karmić strudzonych wodniaków, rowerzystów i turystów poszukujących autentycznych smaków Kaszub. Przytulny kominek, ciemne naturalne drewno i bliskość szumu fal czynią każde danie wyjątkowym. Zapraszamy starszych, młodszych, całe rodziny!",
+    "menuEtykieta": "Karta dań i napojów",
+    "menuTytul": "Menu Naszej Tawerny",
+    "menuStopka": "* Ryby smażymy na bieżąco. Oferta dań może się nieznacznie różnić w zależności od dnia i dostaw świeżych ryb."
+  },
+  "kontakt": {
+    "etykieta": "Zapraszamy na Kaszuby",
+    "tytul": "Kontakt i Lokalizacja",
+    "biuro": "Biuro Stanicy Swornegacie",
+    "naglowek": "Jak się z nami skontaktować?",
+    "opis": "Szybki kontakt telefoniczny to u nas podstawa. Jeśli masz pytania o rezerwację lub spływy – śmiało dzwoń!",
+    "godziny": "* Zapraszamy od poniedziałku do niedzieli. Recepcja i Tawerna są czynne od rana do późnego wieczora.",
+    "mapaEtykieta": "Gdzie dokładnie jesteśmy?",
+    "mapaTytul": "Swornegacie nad rzeką Zbrzyca"
+  },
+  "stopka": {
+    "opis": "Stanica Wodna PTTK pod nowym zarządem od 4 kwietnia 2025 roku. Oferujemy noclegi w odnowionych domkach letniskowych z aneksami kuchennymi i prywatnymi łazienkami. Do dyspozycji gości przygotowaliśmy trawiaste pole namiotowe, prywatne pomosty, spływy kajakowe oraz przytulną tawernę z wyśmienitym jedzeniem."
+  }
+}

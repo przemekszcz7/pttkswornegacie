@@ -1,0 +1,114 @@
+{
+  "sekcje": [
+    {
+      "tytul": "Nasze Smażone Ryby",
+      "pozycje": [
+        {
+          "nazwa": "Pstrąg Smażony z Masłem Ziołowym",
+          "cena": "14 zł / 100g",
+          "opis": "Świeży pstrąg z lokalnego potoku, chrupiąca skórka, aromatyczne masło z ziołami.",
+          "etykieta": "Specjał Stanicy"
+        },
+        {
+          "nazwa": "Sandacz Smażony (Filat)",
+          "cena": "16 zł / 100g",
+          "opis": "Delikatne, soczyste filety z sandacza podawane z cytryną.",
+          "etykieta": "Bardzo popularny"
+        },
+        {
+          "nazwa": "Okoń z Patelni",
+          "cena": "13 zł / 100g",
+          "opis": "Smażony na złoty kolor, tradycyjny przysmak rzek kaszubskich.",
+          "etykieta": ""
+        },
+        {
+          "nazwa": "Śledzik w Oleju z Cebulką",
+          "cena": "16 zł / porcja",
+          "opis": "Tradycyjna, swojska przystawka.",
+          "etykieta": ""
+        }
+      ]
+    },
+    {
+      "tytul": "Rozgrzewające Zupy Domowe",
+      "pozycje": [
+        {
+          "nazwa": "Żurek Kociewski z Jajkiem i Kiełbasą",
+          "cena": "18 zł",
+          "opis": "Na prawdziwym zakwasie, z białą kiełbasą, jajkiem i majerankiem.",
+          "etykieta": "Klasyk"
+        },
+        {
+          "nazwa": "Domowy Rosół z Makaronem",
+          "cena": "15 zł",
+          "opis": "Sycący, gotowany na kilku rodzajach mięs, ze świeżą natką pietruszki.",
+          "etykieta": ""
+        },
+        {
+          "nazwa": "Flaki Wołowe po Staropolsku",
+          "cena": "19 zł",
+          "opis": "Dobrze doprawione, rozgrzewające flaczki, podawane z chlebem.",
+          "etykieta": ""
+        }
+      ]
+    },
+    {
+      "tytul": "Tradycyjne Dania & Klasyki",
+      "pozycje": [
+        {
+          "nazwa": "Ręcznie Lepione Pierogi Ruskie",
+          "cena": "22 zł / 8 szt.",
+          "opis": "Codziennie świeżo lepione na miejscu, podawane ze złocistą cebulką.",
+          "etykieta": "Ręczna robota"
+        },
+        {
+          "nazwa": "Ręcznie Lepione Pierogi z Mięsem",
+          "cena": "24 zł / 8 szt.",
+          "opis": "Sycące, z farszem wieprzowo-wołowym, okraszone skwarkami.",
+          "etykieta": ""
+        },
+        {
+          "nazwa": "Chrupiące Placki Ziemniaczane",
+          "cena": "18 zł / 3 szt.",
+          "opis": "Tarcia według tradycyjnej receptury, podawane ze śmietaną.",
+          "etykieta": ""
+        },
+        {
+          "nazwa": "Tradycyjny Kotlet Schabowy",
+          "cena": "34 zł",
+          "opis": "Klasyk polskiego stołu podawany z purée ziemniaczanym i kapustą zasmażaną.",
+          "etykieta": ""
+        }
+      ]
+    },
+    {
+      "tytul": "Napoje Gorące & Zimne",
+      "pozycje": [
+        {
+          "nazwa": "Bogata Herbata Zimowa z Miodem",
+          "cena": "14 zł",
+          "opis": "Z lipowym miodem, cytryną, pomarańczą i aromatycznymi goździkami.",
+          "etykieta": "Rozgrzewająca"
+        },
+        {
+          "nazwa": "Kawa z Ekspresu (Czarna / Biała)",
+          "cena": "10 zł",
+          "opis": "Świeżo mielone ziarna doskonałej jakości.",
+          "etykieta": ""
+        },
+        {
+          "nazwa": "Zimne Piwo Lane z kija",
+          "cena": "12 zł / 0.5L",
+          "opis": "Idealne orzeźwienie po słonecznym spływie kajakowym.",
+          "etykieta": ""
+        },
+        {
+          "nazwa": "Kompot Owocowy",
+          "cena": "8 zł / szklanka",
+          "opis": "Tradycyjny, ze świeżych sezonowych owoców.",
+          "etykieta": ""
+        }
+      ]
+    }
+  ]
+}
