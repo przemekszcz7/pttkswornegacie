@@ -1,6 +1,7 @@
 import React, { useState, useEffect, useRef, useMemo } from 'react';
 import { Calendar as CalendarIcon, AlertCircle, Phone, Mail, FileText, User, RefreshCw, Lock, Send } from 'lucide-react';
 import { sendInquiry } from '../sendInquiry';
+import { USTAWIENIA } from '../content';
 
 // Klucz do ODCZYTU publicznych kalendarzy Google (ograniczony referrerem w Google Cloud Console)
 const API_KEY = 'AIzaSyAkBPo1RwLm0Uo5BE7YitkQSU8FN2dy1Sw';
@@ -10,9 +11,50 @@ interface BookedRange { start: string; end: string; }
 interface Props {
   cottageId: string;      // unikalne id (np. "domek-4")
   cottageName: string;
-  calendarId: string;     // puste = brak kalendarza Google (wszystkie terminy wolne)
+  calendarId: string;     // opcjonalny własny kalendarz domku (łączony ze wspólnym kalendarzem z Ustawień)
+  cottageNumber: number;
   pricePerDay: number;    // 0 = cena nieustalona
   onSent: () => void;
+}
+
+
+// ── Wspólny kalendarz: jeden kalendarz dla wszystkich domków ─────────────────
+// Format tytułu wydarzenia:  Domek 4 – Kowalski
+//   Domek 4 – Kowalski            → domek 4
+//   Domki 4, 5, 6 – grupa         → domki 4, 5 i 6
+//   Domki 4 do 7 – kolonie        → domki 4, 5, 6, 7
+//   Wszystkie domki – remont      → wszystkie domki
+// Liczy się tylko początek tytułu (do numerów); opis po myślniku jest dowolny.
+const SHARED_CALENDAR_ID: string = (USTAWIENIA as any).kalendarzGlowny || '';
+const eventsCache = new Map<string, Promise<any[]>>();
+
+function fetchCalendarEvents(id: string): Promise<any[]> {
+  let p = eventsCache.get(id);
+  if (!p) {
+    const today = new Date();
+    today.setHours(0, 0, 0, 0);
+    const limit = new Date();
+    limit.setDate(today.getDate() + 365);
+    const url = `https://www.googleapis.com/calendar/v3/calendars/${encodeURIComponent(id)}/events?key=${API_KEY}&timeMin=${encodeURIComponent(today.toISOString())}&timeMax=${encodeURIComponent(limit.toISOString())}&singleEvents=true&orderBy=startTime&maxResults=2500`;
+    p = fetch(url).then(async (r) => {
+      if (!r.ok) throw new Error(`HTTP ${r.status}`);
+      return (await r.json()).items || [];
+    });
+    p.catch(() => eventsCache.delete(id)); // przy błędzie pozwól spróbować ponownie
+    eventsCache.set(id, p);
+  }
+  return p;
+}
+
+function eventConcernsCottage(summary: string | undefined, number: number): boolean {
+  const s = (summary || '').trim().toLowerCase();
+  if (/^wszystkie/.test(s)) return true;
+  const m = s.match(/^(?:domek|domki|dom|d)?\s*#?\s*(\d+)(?:\s+do\s+(\d+)|((?:\s*(?:,|\+|&|\bi\b|\boraz\b)\s*\d+)*))/);
+  if (!m) return false;
+  const first = Number(m[1]);
+  if (m[2]) return number >= Math.min(first, Number(m[2])) && number <= Math.max(first, Number(m[2]));
+  const nums = [first, ...((m[3] || '').match(/\d+/g) || []).map(Number)];
+  return nums.includes(number);
 }
 
 const formatDateStr = (date: Date): string => {
@@ -34,7 +76,7 @@ const getDatesInRange = (startDateStr: string, endDateStr: string): string[] => 
   return dates;
 };
 
-export default function BookingInquiry({ cottageId, cottageName, calendarId, pricePerDay, onSent }: Props) {
+export default function BookingInquiry({ cottageId, cottageName, calendarId, cottageNumber, pricePerDay, onSent }: Props) {
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState<string | null>(null);
   const [rangeError, setRangeError] = useState<string | null>(null);
@@ -61,8 +103,8 @@ export default function BookingInquiry({ cottageId, cottageName, calendarId, pri
   }, [bookedRanges]);
 
   useEffect(() => {
-    if (calendarId) fetchBookedEvents();
-  }, [calendarId]);
+    if (calendarId || SHARED_CALENDAR_ID) fetchBookedEvents();
+  }, [calendarId, cottageNumber]);
 
   useEffect(() => {
     let instance: any = null;
@@ -122,20 +164,18 @@ export default function BookingInquiry({ cottageId, cottageName, calendarId, pri
   }, [blockedDatesSet]);
 
   const fetchBookedEvents = async () => {
-    if (!calendarId) return;
+    if (!calendarId && !SHARED_CALENDAR_ID) return;
     setLoading(true);
     setError(null);
     setRangeError(null);
     try {
-      const today = new Date();
-      today.setHours(0, 0, 0, 0);
-      const limit = new Date();
-      limit.setDate(today.getDate() + 365);
-      const url = `https://www.googleapis.com/calendar/v3/calendars/${encodeURIComponent(calendarId)}/events?key=${API_KEY}&timeMin=${encodeURIComponent(today.toISOString())}&timeMax=${encodeURIComponent(limit.toISOString())}&singleEvents=true&orderBy=startTime&maxResults=250`;
-      const response = await fetch(url);
-      if (!response.ok) throw new Error(`HTTP ${response.status}`);
-      const data = await response.json();
-      const ranges: BookedRange[] = (data.items || [])
+      // własny kalendarz domku (jeśli ustawiony) + wydarzenia z wspólnego kalendarza dotyczące tego domku
+      const own = calendarId ? await fetchCalendarEvents(calendarId) : [];
+      const shared = SHARED_CALENDAR_ID && SHARED_CALENDAR_ID !== calendarId
+        ? (await fetchCalendarEvents(SHARED_CALENDAR_ID)).filter((ev: any) => eventConcernsCottage(ev.summary, cottageNumber))
+        : [];
+      const relevant = [...own, ...shared];
+      const ranges: BookedRange[] = relevant
         .map((ev: any) => {
           if (ev.start?.date) return { start: ev.start.date, end: ev.end.date };
           if (ev.start?.dateTime) return { start: ev.start.dateTime.split('T')[0], end: ev.end.dateTime.split('T')[0] };
@@ -205,7 +245,7 @@ export default function BookingInquiry({ cottageId, cottageName, calendarId, pri
     <div className="bg-[#120a06]/95 border border-tawerna-gold/25 rounded-2xl p-5 shadow-lg text-left w-full">
       <div className="flex items-center justify-between pb-3 mb-4 border-b border-tawerna-gold/15">
         <h4 className="font-display font-black text-lg text-white leading-tight">Wybierz termin pobytu</h4>
-        {calendarId && (
+        {(calendarId || SHARED_CALENDAR_ID) && (
           <button
             type="button"
             onClick={fetchBookedEvents}
@@ -247,7 +287,7 @@ export default function BookingInquiry({ cottageId, cottageName, calendarId, pri
           </div>
         </div>
 
-        {calendarId && (
+        {(calendarId || SHARED_CALENDAR_ID) && (
           <div className="flex flex-wrap items-center gap-x-4 gap-y-1 text-xs">
             <span className="text-emerald-300 font-medium">● Wolny termin</span>
             <span className="text-red-300 font-medium line-through">✕ Termin zajęty</span>

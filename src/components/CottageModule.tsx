@@ -64,6 +64,7 @@ export default function CottageModule({ domek, onSent }: { domek: Domek; onSent:
             cottageId={id}
             cottageName={domek.nazwa}
             calendarId={domek.calendarId}
+            cottageNumber={domek.numer}
             pricePerDay={domek.cena}
             onSent={onSent}
           />

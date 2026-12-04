@@ -28,5 +28,15 @@ Logowanie przez konto GitHub. Jednorazowo:
 W panelu: **Domki** (19 modułów – opisy, ceny, 8 zdjęć, ID kalendarza Google), **Teksty strony głównej**, **Menu Tawerny**, **Ustawienia** (telefon, adres, e-mail, tekst „Dziękujemy”).
 Zamiana zdjęcia: kliknij zdjęcie → „Wybierz inny obraz” → wgraj nowe.
 
-## 3. Kalendarz Google domków 4–19
-Dla nowych domków utwórz osobne kalendarze Google (publiczne do odczytu) i wklej ich ID w polu „ID kalendarza Google”. Puste pole = domek bez blokowania terminów.
+## 3. Kalendarz Google – jeden wspólny dla wszystkich domków
+ID wspólnego kalendarza jest wpisane w panelu: **Ustawienia → Wspólny kalendarz Google**. Kalendarz musi być publiczny do odczytu.
+Każdą rezerwację dodaj jako wydarzenie całodniowe (od dnia przyjazdu do dnia wyjazdu) z tytułem zaczynającym się od numeru domku:
+
+| Tytuł wydarzenia | Blokuje |
+|---|---|
+| `Domek 4 – Kowalski` | domek 4 |
+| `Domki 4, 5, 6 – grupa` | domki 4, 5 i 6 |
+| `Domki 4 do 7 – kolonie` | domki 4, 5, 6 i 7 |
+| `Wszystkie domki – remont` | wszystkie domki |
+
+Numer musi być na początku tytułu, a opis po myślniku jest dowolny. Pole „Dodatkowy własny kalendarz” przy domku zwykle zostaw puste; jeśli jest wypełnione, terminy z obu kalendarzy się łączą.
