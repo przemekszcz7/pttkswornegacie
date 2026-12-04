@@ -1,11 +1,16 @@
-# Panel administracyjny Decap CMS – dostępny pod adresem https://pttkswornegacie.pl/admin/
-# WAŻNE: w linii 'repo' wpisz swój login GitHub i nazwę repozytorium, np. jankowalski/pttkswornegacie
+# Panel administracyjny Decap CMS – https://pttkswornegacie.pl/admin/
+# Logowanie e-mailem i hasłem przez DecapBridge (decapbridge.com).
+# WAŻNE: zamiast poniższego bloku "backend" wklej blok wygenerowany w panelu DecapBridge
+# (zawiera identyfikator Twojej strony, którego nie da się tu wpisać z góry).
 backend:
-  name: github
-  repo: TWOJ_LOGIN_GITHUB/NAZWA_REPOZYTORIUM
+  name: git-gateway
+  repo: przemekszcz7/pttkswornegacie
   branch: main
-  base_url: https://api.netlify.com
-  auth_endpoint: auth
+  auth_type: pkce
+  base_url: https://auth.decapbridge.com
+  auth_endpoint: /sites/e35bb435-eae8-4343-b1a8-e61b2b862dce/pkce
+  auth_token_endpoint: /sites/e35bb435-eae8-4343-b1a8-e61b2b862dce/token
+  gateway_url: https://gateway.decapbridge.com
 locale: pl
 site_url: https://pttkswornegacie.pl
 display_url: https://pttkswornegacie.pl
