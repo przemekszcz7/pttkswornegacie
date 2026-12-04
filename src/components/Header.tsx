@@ -18,6 +18,22 @@ export default function Header() {
     return () => window.removeEventListener('scroll', handleScroll);
   }, []);
 
+  // Blokada przewijania strony pod otwartym menu + zamykanie klawiszem Esc
+  useEffect(() => {
+    if (!isOpen) return;
+    const prevOverflow = document.body.style.overflow;
+    document.body.style.overflow = 'hidden';
+    const onKey = (e: KeyboardEvent) => e.key === 'Escape' && setIsOpen(false);
+    const onResize = () => window.innerWidth >= 1024 && setIsOpen(false);
+    window.addEventListener('keydown', onKey);
+    window.addEventListener('resize', onResize);
+    return () => {
+      document.body.style.overflow = prevOverflow;
+      window.removeEventListener('keydown', onKey);
+      window.removeEventListener('resize', onResize);
+    };
+  }, [isOpen]);
+
   const navLinks = [
     { href: '#o-nas', label: 'O nas' },
     { href: '#zarezerwuj', label: 'Zarezerwuj nocleg' },
@@ -26,11 +42,14 @@ export default function Header() {
   ];
 
   return (
+    <>
     <header
       className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
-        scrolled
-          ? 'bg-tawerna-dark/95 border-b border-tawerna-gold/20 shadow-lg backdrop-blur-md py-2'
-          : 'bg-gradient-to-b from-tawerna-dark/90 to-transparent py-4'
+        isOpen
+          ? 'bg-tawerna-dark border-b border-tawerna-gold/20 py-2'
+          : scrolled
+            ? 'bg-tawerna-dark/95 border-b border-tawerna-gold/20 shadow-lg backdrop-blur-md py-2'
+            : 'bg-gradient-to-b from-tawerna-dark/90 to-transparent py-4'
       }`}
     >
       <div className="max-w-7xl mx-auto px-4 md:px-8 flex items-center justify-between">
@@ -107,16 +126,21 @@ export default function Header() {
         {/* Mobile Burger Trigger */}
         <button
           onClick={() => setIsOpen(!isOpen)}
+          aria-label={isOpen ? 'Zamknij menu' : 'Otwórz menu'}
+          aria-expanded={isOpen}
           className="lg:hidden p-2 rounded-md border border-tawerna-gold/30 text-tawerna-sand hover:text-tawerna-gold focus:outline-none transition"
         >
           {isOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
         </button>
       </div>
 
-      {/* Mobile Drawer */}
+    </header>
+
+    {/* Mobile Drawer – poza <header>, bo backdrop-blur nagłówka psuje position:fixed */}
       <div
-        className={`fixed inset-0 top-[64px] md:top-[72px] bg-tawerna-dark/98 backdrop-blur-lg z-40 transition-all duration-350 transform ${
-          isOpen ? 'translate-x-0 opacity-100' : 'translate-x-full opacity-0'
+        aria-hidden={!isOpen}
+        className={`fixed inset-x-0 bottom-0 top-[64px] md:top-[72px] h-[calc(100dvh-64px)] md:h-[calc(100dvh-72px)] overflow-y-auto bg-tawerna-dark z-40 transition-transform duration-300 ${
+          isOpen ? 'translate-x-0 visible' : 'translate-x-full invisible pointer-events-none'
         } lg:hidden flex flex-col justify-between`}
       >
         <div className="px-6 py-8 flex flex-col gap-6">
@@ -165,6 +189,6 @@ export default function Header() {
           </a>
         </div>
       </div>
-    </header>
+    </>
   );
 }

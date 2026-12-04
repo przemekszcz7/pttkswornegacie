@@ -37,7 +37,6 @@ export async function sendInquiry(d: InquiryData) {
     `Domek: ${d.cottage}`,
     `Przyjazd: ${d.checkIn}`,
     `Odjazd: ${d.checkOut} (${d.nights} ${d.nights === 1 ? 'noc' : 'nocy'})`,
-    `Cena orientacyjna: ${d.price}`,
     '',
     `Imię i nazwisko: ${d.name}`,
     `Telefon: ${d.phone}`,
