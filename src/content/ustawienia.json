@@ -1,17 +1,17 @@
 {
-  "dziekujeTekst": "Dziękujemy, Twoje zapytanie o pobyt zostało wysłane do obiektu. Skontaktujemy się z Tobą drogą mailową w ciągu 24 godzin, aby potwierdzić dostępność terminu oraz przekazać dalsze instrukcje dotyczące dokonania rezerwacji. Prosimy również o sprawdzenie folderu SPAM, jeśli wiadomość nie pojawi się w skrzynce odbiorczej.",
-  "emailjsTemplateClientId": "template_9a8l35n",
+  "emailTo": "pttkswornegacie@gmail.com",
+  "telefon": "798 550 017",
+  "telefonLink": "+48798550017",
+  "email": "pttkswornegacie@gmail.com",
+  "adres": "Zbrzyca 17, Swornegacie 89-608",
   "facebook": "https://www.facebook.com/profile.php?id=61574715944986",
   "logo": "https://i.ibb.co/TxnBQf0H/613302369-122168003180823864-3793124179119175346-n.jpg",
-  "emailjsServiceId": "service_dlku4us",
   "dziekujeTytul": "Dziękujemy!",
-  "emailjsTemplateOwnerId": "template_kuh0x1h",
-  "emailjsPublicKey": "dhNrdDcpnnhXleoWL",
-  "telefonLink": "+48798550017",
+  "dziekujeTekst": "Dziękujemy, Twoje zapytanie o pobyt zostało wysłane do obiektu. Skontaktujemy się z Tobą drogą mailową w ciągu 24 godzin, aby potwierdzić dostępność terminu oraz przekazać dalsze instrukcje dotyczące dokonania rezerwacji. Prosimy również o sprawdzenie folderu SPAM, jeśli wiadomość nie pojawi się w skrzynce odbiorczej.",
   "dziekujeGuzik": "Wróć na stronę",
-  "emailTo": "przemekszcz7@gmail.com",
-  "telefon": "798 550 017",
-  "kalendarzGlowny": "221ee9f655fe4f280b8ac1c18643a03a096b7d2f35e038dabd755da1e0bf9f89@group.calendar.google.com",
-  "email": "pttkswornegacie@gmail.com",
-  "adres": "Zbrzyca 17, Swornegacie 89-608"
+  "emailjsServiceId": "service_dlku4us",
+  "emailjsPublicKey": "dhNrdDcpnnhXleoWL",
+  "emailjsTemplateOwnerId": "template_kuh0x1h",
+  "emailjsTemplateClientId": "template_9a8l35n",
+  "kalendarzGlowny": "221ee9f655fe4f280b8ac1c18643a03a096b7d2f35e038dabd755da1e0bf9f89@group.calendar.google.com"
 }

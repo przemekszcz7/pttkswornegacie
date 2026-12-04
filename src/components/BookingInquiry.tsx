@@ -4,6 +4,9 @@ import { sendInquiry } from '../sendInquiry';
 import { USTAWIENIA } from '../content';
 
 // Klucz do ODCZYTU publicznych kalendarzy Google (ograniczony referrerem w Google Cloud Console)
+// Integracja z kalendarzem Google WYŁĄCZONA. Aby włączyć ponownie, zmień na true.
+const CALENDAR_ENABLED = false;
+
 const API_KEY = 'AIzaSyAkBPo1RwLm0Uo5BE7YitkQSU8FN2dy1Sw';
 
 interface BookedRange { start: string; end: string; }
@@ -103,7 +106,7 @@ export default function BookingInquiry({ cottageId, cottageName, calendarId, cot
   }, [bookedRanges]);
 
   useEffect(() => {
-    if (calendarId || SHARED_CALENDAR_ID) fetchBookedEvents();
+    if (CALENDAR_ENABLED && (calendarId || SHARED_CALENDAR_ID)) fetchBookedEvents();
   }, [calendarId, cottageNumber]);
 
   useEffect(() => {
@@ -164,7 +167,7 @@ export default function BookingInquiry({ cottageId, cottageName, calendarId, cot
   }, [blockedDatesSet]);
 
   const fetchBookedEvents = async () => {
-    if (!calendarId && !SHARED_CALENDAR_ID) return;
+    if (!CALENDAR_ENABLED || (!calendarId && !SHARED_CALENDAR_ID)) return;
     setLoading(true);
     setError(null);
     setRangeError(null);
@@ -245,7 +248,7 @@ export default function BookingInquiry({ cottageId, cottageName, calendarId, cot
     <div className="bg-[#120a06]/95 border border-tawerna-gold/25 rounded-2xl p-5 shadow-lg text-left w-full">
       <div className="flex items-center justify-between pb-3 mb-4 border-b border-tawerna-gold/15">
         <h4 className="font-display font-black text-lg text-white leading-tight">Wybierz termin pobytu</h4>
-        {(calendarId || SHARED_CALENDAR_ID) && (
+        {(CALENDAR_ENABLED && (calendarId || SHARED_CALENDAR_ID)) && (
           <button
             type="button"
             onClick={fetchBookedEvents}
@@ -287,7 +290,7 @@ export default function BookingInquiry({ cottageId, cottageName, calendarId, cot
           </div>
         </div>
 
-        {(calendarId || SHARED_CALENDAR_ID) && (
+        {(CALENDAR_ENABLED && (calendarId || SHARED_CALENDAR_ID)) && (
           <div className="flex flex-wrap items-center gap-x-4 gap-y-1 text-xs">
             <span className="text-emerald-300 font-medium">● Wolny termin</span>
             <span className="text-red-300 font-medium line-through">✕ Termin zajęty</span>
