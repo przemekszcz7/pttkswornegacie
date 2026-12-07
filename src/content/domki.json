@@ -1,8 +1,8 @@
 {
   "domki": [
     {
-      "podtytul": "Klimatyczna, drewniana przystań idealna dla par",
-      "badge": "DLA 2 OSÓB",
+      "podtytul": "Murowany domek typu Pavilon z antresolą.",
+      "badge": "DLA 4 OSÓB",
       "atuty": [
         {
           "tekst": "Łoże małżeńskie"
@@ -17,10 +17,10 @@
           "tekst": "Taras i grill"
         }
       ],
-      "opis": "Przytulne wnętrze pachnące sosnowym lasem. Domek wyposażony jest w prywatną łazienkę z ciepłą wodą, w pełni sprawny aneks kuchenny z lodówką i płytą grzewczą, wygodne łoże małżeńskie oraz zadaszony taras z meblami ogrodowymi i prywatnym grillem.",
-      "nazwa": "Domek Dwuosobowy",
+      "opis": "Murowany domek wyposażony jest w prywatną łazienkę z ciepłą wodą, mini aneks kuchenny z lodówką i czajnikiem, dwie dwu-osobowe sofy (jedna na antresoli) z prywatną strefą jadalnianą i z meblami ogrodowymi. Prywatny balkon z widokiem na jezioro Witoczno. ",
+      "nazwa": "Domek 4-osobowy",
       "numer": 1,
-      "cena": 180,
+      "cena": 240,
       "zdjecia": [
         {
           "image": "https://i.ibb.co/rfFNFkdn/645652060-122175493232823864-2357191817385338388-n.jpg",
@@ -194,35 +194,35 @@
       "cena": 0,
       "zdjecia": [
         {
-          "image": "/uploads/stokrotka-zewnatrz.jpg",
+          "image": "/placeholders/foto-1.svg",
           "alt": "Zdjęcie 1"
         },
         {
-          "image": "/uploads/kibel.jpg",
+          "image": "/placeholders/foto-2.svg",
           "alt": "Zdjęcie 2"
         },
         {
-          "image": "/uploads/rozpacz.jpg",
+          "image": "/placeholders/foto-3.svg",
           "alt": "Zdjęcie 3"
         },
         {
-          "image": "/uploads/sracz2.jpg",
+          "image": "/placeholders/foto-4.svg",
           "alt": "Zdjęcie 4"
         },
         {
-          "image": "/uploads/hamak.jpg",
+          "image": "/placeholders/foto-5.svg",
           "alt": "Zdjęcie 5"
         },
         {
-          "image": "/uploads/lodowka.jpg",
+          "image": "/placeholders/foto-6.svg",
           "alt": "Zdjęcie 6"
         },
         {
-          "image": "/uploads/rower-wodny.jpg",
+          "image": "/placeholders/foto-7.svg",
           "alt": "Zdjęcie 7"
         },
         {
-          "image": "/uploads/hamak.jpg",
+          "image": "/placeholders/foto-8.svg",
           "alt": "Zdjęcie 8"
         }
       ],
@@ -251,19 +251,19 @@
       "cena": 0,
       "zdjecia": [
         {
-          "image": "/uploads/img20260722162511-1-.jpg",
+          "image": "/placeholders/foto-1.svg",
           "alt": "Zdjęcie 1"
         },
         {
-          "image": "/uploads/img20260722162711-1-.jpg",
+          "image": "/placeholders/foto-2.svg",
           "alt": "Zdjęcie 2"
         },
         {
-          "image": "/uploads/stokrotka-zewnatrz.jpg",
+          "image": "/placeholders/foto-3.svg",
           "alt": "Zdjęcie 3"
         },
         {
-          "image": "/uploads/img20260722162540-1-.jpg",
+          "image": "/placeholders/foto-4.svg",
           "alt": "Zdjęcie 4"
         },
         {
