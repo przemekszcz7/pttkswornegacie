@@ -66,7 +66,7 @@ export default function Header() {
             className="w-12 h-12 md:w-14 md:h-14 rounded-full border-2 border-tawerna-gold object-cover shadow-md transition-transform duration-300 group-hover:scale-105"
             referrerPolicy="no-referrer"
           />
-          <div className="flex flex-col">
+          <div className="hidden md:flex flex-col">
             <span className="font-display font-bold text-sm md:text-md tracking-wider text-tawerna-gold group-hover:text-tawerna-gold-hover transition-colors">
               P T T K
             </span>
@@ -74,6 +74,26 @@ export default function Header() {
               Swornegacie
             </span>
           </div>
+        </a>
+
+        {/* Logo PTTK – na środku nagłówka (telefon/tablet); na dużych ekranach przed menu */}
+        <a
+          href="https://www.pttk.pl"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="Polskie Towarzystwo Turystyczno-Krajoznawcze"
+          className="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 lg:hidden xl:flex xl:static xl:translate-x-0 xl:translate-y-0 items-center"
+        >
+          <img
+            src="https://i.postimg.cc/R0tGx8sG/PREVIEW-PTTK-by-Ct-LOGO-FULL-Small-Area-Only.png"
+            alt="PTTK – Polskie Towarzystwo Turystyczno-Krajoznawcze"
+            width="44"
+            height="44"
+            className="h-9 w-9 md:h-11 md:w-11 object-contain"
+            decoding="async"
+            referrerPolicy="no-referrer"
+            onError={(e) => { (e.currentTarget.parentElement as HTMLElement).style.display = 'none'; }}
+          />
         </a>
 
         {/* Desktop Navigation */}
