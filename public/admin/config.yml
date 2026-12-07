@@ -1,16 +1,23 @@
 # Panel administracyjny Decap CMS – https://pttkswornegacie.pl/admin/
-# Logowanie e-mailem i hasłem przez DecapBridge (decapbridge.com).
-# WAŻNE: zamiast poniższego bloku "backend" wklej blok wygenerowany w panelu DecapBridge
-# (zawiera identyfikator Twojej strony, którego nie da się tu wpisać z góry).
+# Logowanie e-mailem i hasłem przez DecapBridge (klasyczne logowanie, zalecane przez DecapBridge).
+# Blok "backend" pochodzi z panelu DecapBridge – nie zmieniaj go ręcznie.
 backend:
   name: git-gateway
   repo: przemekszcz7/pttkswornegacie
   branch: main
-  auth_type: pkce
-  base_url: https://auth.decapbridge.com
-  auth_endpoint: /sites/e35bb435-eae8-4343-b1a8-e61b2b862dce/pkce
-  auth_token_endpoint: /sites/e35bb435-eae8-4343-b1a8-e61b2b862dce/token
+  identity_url: https://auth.decapbridge.com/sites/e35bb435-eae8-4343-b1a8-e61b2b862dce
   gateway_url: https://gateway.decapbridge.com
+
+  # Kto co zmienił (widoczne w historii commitów)
+  commit_messages:
+    create: Create {{collection}} “{{slug}}” - {{author-name}} <{{author-login}}> via DecapBridge
+    update: Update {{collection}} “{{slug}}” - {{author-name}} <{{author-login}}> via DecapBridge
+    delete: Delete {{collection}} “{{slug}}” - {{author-name}} <{{author-login}}> via DecapBridge
+    uploadMedia: Upload “{{path}}” - {{author-name}} <{{author-login}}> via DecapBridge
+    deleteMedia: Delete “{{path}}” - {{author-name}} <{{author-login}}> via DecapBridge
+    openAuthoring: Message {{message}} - {{author-name}} <{{author-login}}> via DecapBridge
+
+logo_url: https://decapbridge.com/decapcms-with-bridge.svg
 locale: pl
 site_url: https://pttkswornegacie.pl
 display_url: https://pttkswornegacie.pl
