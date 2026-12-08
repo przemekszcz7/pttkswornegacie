@@ -766,26 +766,29 @@
       "calendarId": ""
     },
     {
-      "podtytul": "Krótki opis domku – uzupełnij w panelu",
-      "badge": "DLA ? OSÓB",
+      "podtytul": "Pokój nad tawerną ze wspólnym korytarzem.",
+      "badge": "Dla 3 osób",
       "atuty": [
         {
-          "tekst": "Atut domku 1"
+          "tekst": "3 pojedyncze łóżka"
         },
         {
-          "tekst": "Atut domku 2"
+          "tekst": "Prywatna łazienka"
         },
         {
-          "tekst": "Atut domku 3"
+          "tekst": "Widok na las"
         },
         {
-          "tekst": "Atut domku 4"
+          "tekst": "Dostępne miejsce na grill i ognisko."
+        },
+        {
+          "tekst": "Leżaki, hamaki."
         }
       ],
-      "opis": "Opis domku do uzupełnienia w panelu administracyjnym (Domki → ten domek → Opis).",
-      "nazwa": "Domek nr 14",
+      "opis": "Komfortowy pokój nad tawerną – wszystko, czego potrzebujesz, w zasięgu ręki\nWygodny, przytulny pokój zlokalizowany tuż nad naszą tawerną to idealna propozycja dla osób, które cenią sobie komfort, bliskość wszystkich udogodnień oraz niepowtarzalny, drewniany klimat. To świetna baza dla kajakarzy, rowerzystów, par oraz wszystkich gości szukających wygodnego noclegu w sercu ośrodka.",
+      "nazwa": "Pokój nr 14 (nad tawerną)",
       "numer": 14,
-      "cena": 0,
+      "cena": 240,
       "zdjecia": [
         {
           "image": "/placeholders/foto-1.svg",
