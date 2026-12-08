@@ -697,26 +697,32 @@
       "calendarId": ""
     },
     {
-      "podtytul": "Krótki opis domku – uzupełnij w panelu",
-      "badge": "DLA ? OSÓB",
+      "podtytul": "Domek czarownicy.",
+      "badge": "Dla 3 osób",
       "atuty": [
         {
-          "tekst": "Atut domku 1"
+          "tekst": "Prywatna łazienka"
         },
         {
-          "tekst": "Atut domku 2"
+          "tekst": "3 wbudowane łóżka pojedyncze"
         },
         {
-          "tekst": "Atut domku 3"
+          "tekst": "Balkon z nimi tarasem"
         },
         {
-          "tekst": "Atut domku 4"
+          "tekst": "Widok na las i jezioro"
+        },
+        {
+          "tekst": "Lodówka, czajnik"
+        },
+        {
+          "tekst": "Oryginalny, kultowy styl, jedyny w Polsce"
         }
       ],
-      "opis": "Opis domku do uzupełnienia w panelu administracyjnym (Domki → ten domek → Opis).",
-      "nazwa": "Domek nr 13",
+      "opis": "Klimatyczny domek typu „kurza stopka” – nocleg z wyjątkowym charakterem\nSzukasz miejsca z duszą, które łączy kultowy, wakacyjny klimat z bliskością przyrody? Nasz drewniany domek typu „kurza stopka” to wyjątkowa propozycja dla osób ceniących oryginalną architekturę, swobodę oraz niepowtarzalną atmosferę wypoczynku wśród drzew.\nCharakterystyczna, podwyższona bryła domku zapewnia poczucie prywatności i wspaniały widok na zielone otoczenie z wyższego poziomu, a zadaszona przestrzeń pod wysuniętym piętrem tworzy idealne miejsce na poranną kawę, relaks w cieniu czy schronienie przed letnim deszczem. Wnętrze wykończone naturalnym drewnem pachnie lasem i tworzy ciepłą, przytulną przestrzeń, w której od pierwszej chwili można poczuć prawdziwy wakacyjny luz.",
+      "nazwa": "Domek nr 13 Kurze stópki",
       "numer": 13,
-      "cena": 0,
+      "cena": 240,
       "zdjecia": [
         {
           "image": "/placeholders/foto-1.svg",
