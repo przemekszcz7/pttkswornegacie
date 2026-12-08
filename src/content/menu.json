@@ -26,6 +26,12 @@
           "cena": "28 zł / 6szt.         38zł/10szt.",
           "opis": "Harmonijne i niezwykle aromatyczne połączenie delikatnego, białego sera ze smakiem świeżych, podsmażonych na złoto pieczarek. Aksamitny farsz wzbogacony zeszkloną cebulką i doprawiony odrobiną czarnego pieprzu rozpływa się w ustach, a otula go nasze tradycyjne, cienkie i miękkie ciasto.",
           "etykieta": "Idealne dla wegetarian."
+        },
+        {
+          "nazwa": "Pierogi ze szpinakiem i serem żółtym.",
+          "cena": "28 zł/ 6szt.         38zł/10szt.",
+          "opis": "W naszym cieście zamknęliśmy soczyste liście szpinaku duszone z odrobiną czosnku i gałki muszkatołowej, połączone z aromatycznym, rozpuszczonym żółtym serem, który nadaje farszowi kremowej głębi.\nPodajemy z zeszkloną cebulką i kleksem gęstej śmietany.",
+          "etykieta": "Idealne dla wegeterianów."
         }
       ]
     },
@@ -109,6 +115,7 @@
           "etykieta": ""
         }
       ]
-    }
+    },
+    {}
   ]
 }
