@@ -44,6 +44,12 @@
           "cena": "32zł/ 6szt.          45zł/ 10szt.",
           "opis": "Każdy pieróg wypełniliśmy po brzegi soczystymi, aromatycznymi jagodami, które podczas gotowania uwalniają swój głęboki, słodko-kwaskowaty sok. Całe owoce!",
           "etykieta": "Niekwestionowany hit sezonu!"
+        },
+        {
+          "nazwa": "Pierogi z truskawkami",
+          "cena": "30zł/10szt.         40zł/18szt.",
+          "opis": "W ręcznie lepionym cieście zamknęliśmy dojrzałe, aromatyczne truskawki, które podczas gotowania zamieniają się w pachnące, lekko kwaskowate nadzienie.",
+          "etykieta": "Pierogi na słodko"
         }
       ]
     },
