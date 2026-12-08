@@ -82,13 +82,13 @@
       ]
     },
     {
-      "tytul": "Tradycyjne Dania & Klasyki",
+      "tytul": "Smaki kaszub",
       "pozycje": [
         {
-          "nazwa": "Ręcznie Lepione Pierogi Ruskie",
-          "cena": "22 zł / 8 szt.",
-          "opis": "Codziennie świeżo lepione na miejscu, podawane ze złocistą cebulką.",
-          "etykieta": "Ręczna robota"
+          "nazwa": "Placki ziemniaczane ",
+          "cena": "21 zł / 4 szt.",
+          "opis": "",
+          "etykieta": ""
         },
         {
           "nazwa": "Ręcznie Lepione Pierogi z Mięsem",
