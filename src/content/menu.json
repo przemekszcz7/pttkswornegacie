@@ -57,22 +57,27 @@
       "tytul": "Rozgrzewające Zupy Domowe",
       "pozycje": [
         {
-          "nazwa": "Żurek Kociewski z Jajkiem i Kiełbasą",
-          "cena": "18 zł",
+          "nazwa": "Żurek ",
+          "cena": "22 zł",
           "opis": "Na prawdziwym zakwasie, z białą kiełbasą, jajkiem i majerankiem.",
           "etykieta": "Klasyk"
         },
         {
-          "nazwa": "Domowy Rosół z Makaronem",
-          "cena": "15 zł",
+          "nazwa": "Grochówka",
+          "cena": "22 zł",
           "opis": "Sycący, gotowany na kilku rodzajach mięs, ze świeżą natką pietruszki.",
           "etykieta": ""
         },
         {
           "nazwa": "Flaki Wołowe po Staropolsku",
-          "cena": "19 zł",
+          "cena": "22 zł",
           "opis": "Dobrze doprawione, rozgrzewające flaczki, podawane z chlebem.",
           "etykieta": ""
+        },
+        {
+          "nazwa": "Kaszubska",
+          "cena": "22zł",
+          "etykieta": "hit"
         }
       ]
     },
