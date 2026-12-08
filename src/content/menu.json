@@ -138,6 +138,18 @@
         }
       ]
     },
-    {}
+    {
+      "tytul": "Gorące i zimne napoje.",
+      "pozycje": [
+        {
+          "nazwa": "Kawa Costa ekspresso",
+          "cena": "10z.l"
+        },
+        {
+          "nazwa": "Kawa Costa (americano, latte, cappuccino, flat white)",
+          "cena": "14zł"
+        }
+      ]
+    }
   ]
 }
