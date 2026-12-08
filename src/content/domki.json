@@ -251,35 +251,35 @@
       "cena": 0,
       "zdjecia": [
         {
-          "image": "/placeholders/foto-1.svg",
+          "image": "/uploads/img20260722162511-1-.jpg",
           "alt": "Zdjęcie 1"
         },
         {
-          "image": "/placeholders/foto-2.svg",
+          "image": "/uploads/img20260722162711-1-.jpg",
           "alt": "Zdjęcie 2"
         },
         {
-          "image": "/placeholders/foto-3.svg",
+          "image": "/uploads/img20260722162540-1-.jpg",
           "alt": "Zdjęcie 3"
         },
         {
-          "image": "/placeholders/foto-4.svg",
+          "image": "/uploads/img20250510155918.jpg",
           "alt": "Zdjęcie 4"
         },
         {
-          "image": "/placeholders/foto-5.svg",
+          "image": "/uploads/hamak.jpg",
           "alt": "Zdjęcie 5"
         },
         {
-          "image": "/placeholders/foto-6.svg",
+          "image": "/uploads/booking-cover3.jpg",
           "alt": "Zdjęcie 6"
         },
         {
-          "image": "/placeholders/foto-7.svg",
+          "image": "/uploads/noc.jpg",
           "alt": "Zdjęcie 7"
         },
         {
-          "image": "/placeholders/foto-8.svg",
+          "image": "/uploads/rower-wodny.jpg",
           "alt": "Zdjęcie 8"
         }
       ],
