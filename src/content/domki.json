@@ -428,23 +428,23 @@
       "cena": 240,
       "zdjecia": [
         {
-          "image": "/placeholders/foto-1.svg",
+          "image": "/uploads/img20250510160034.jpg",
           "alt": "Zdjęcie 1"
         },
         {
-          "image": "/placeholders/foto-2.svg",
+          "image": "/uploads/img20250702123715.jpg",
           "alt": "Zdjęcie 2"
         },
         {
-          "image": "/placeholders/foto-3.svg",
+          "image": "/uploads/img20250702124147.jpg",
           "alt": "Zdjęcie 3"
         },
         {
-          "image": "/placeholders/foto-4.svg",
+          "image": "/uploads/535.jpg",
           "alt": "Zdjęcie 4"
         },
         {
-          "image": "/placeholders/foto-5.svg",
+          "image": "/uploads/539.jpg",
           "alt": "Zdjęcie 5"
         },
         {
@@ -886,32 +886,26 @@
       "calendarId": ""
     },
     {
-      "podtytul": "Domek holenderski z przepięknym widokiem na jezioro.",
+      "podtytul": "Krótki opis domku – uzupełnij w panelu",
       "badge": "DLA 4 OSÓB",
       "atuty": [
         {
-          "tekst": "4 pojedyncze łóżka"
+          "tekst": "Atut domku 1"
         },
         {
-          "tekst": "Lodówka, czajnik"
+          "tekst": "Atut domku 2"
         },
         {
-          "tekst": "Prywatna łazienka"
+          "tekst": "Atut domku 3"
         },
         {
-          "tekst": "Panoramiczne okna z widokiem na jezioro"
-        },
-        {
-          "tekst": "Meble ogrodowe, gril, leżaki."
-        },
-        {
-          "tekst": "Prywatny, schowany domek"
+          "tekst": "Atut domku 4"
         }
       ],
-      "opis": "Komfortowy domek holenderski z bezpośrednim widokiem na jezioro\nWyobraź sobie poranek, w którym budzi Cię szum wody i śpiew ptaków, a pierwszą kawę pijesz, patrząc prosto na taflę jeziora. Nasz przestronny, w pełni wyposażony domek holenderski to idealna propozycja dla osób szukających wysokiego komfortu wypoczynku w samym sercu natury.\nPrzemyślany układ wnętrza zapewnia wygodę porównywalną z domowym apartamentem – do dyspozycji gości oddajemy przytulny salon z panoramicznymi oknami wychodzącymi na wodę, funkcjonalny mini aneks kuchenny, wygodne sypialnie oraz prywatną łazienkę. Tuż przed domkiem znajduje się przestrzeń do wypoczynku na świeżym powietrzu, idealna na relaks z książką, opalanie czy wieczorny odpoczynek przy zachodzie słońca nad jeziorem.",
-      "nazwa": "Domek nr 16 /  Domek holenderski (przyczepa)",
+      "opis": "Opis domku do uzupełnienia w panelu administracyjnym (Domki → ten domek → Opis).",
+      "nazwa": "Domek nr 16 / holenderski",
       "numer": 16,
-      "cena": 240,
+      "cena": 230,
       "zdjecia": [
         {
           "image": "/uploads/img_20260527_145743-1-.jpg",
@@ -1063,27 +1057,24 @@
       "calendarId": ""
     },
     {
-      "podtytul": "Pole namiotowe nad samym jeziorem wśród drzew.",
+      "podtytul": "Krótki opis domku – uzupełnij w panelu",
       "badge": "DLA WIELU OSÓB",
       "atuty": [
         {
-          "tekst": "Sanitariaty z ciepłą wodą"
+          "tekst": "Atut domku 1"
         },
         {
-          "tekst": "Gniazdka prądowe przy namiotach."
+          "tekst": "Atut domku 2"
         },
         {
-          "tekst": "Kuchnia polowa z lodówką, czajnikiem i kuchenką"
+          "tekst": "Atut domku 3"
         },
         {
-          "tekst": "Brak głośnej muzyki - cenimy ciszę!"
-        },
-        {
-          "tekst": "Leżaki, hamaki, grill, ognisko."
+          "tekst": "Atut domku 4"
         }
       ],
-      "opis": "Klimatyczne pole namiotowe wśród drzew – nocleg pod gwiazdami i wieczory przy ognisku\nPrawdziwa wolność, zapach lasu i bliskość natury w najczystszej postaci. Nasze przestronne pole namiotowe, położone w kojącym cieniu drzew, to idealne miejsce dla miłośników biwakowania, kajakarzy, rowerzystów oraz wszystkich, którzy chcą na chwilę zwolnić i odpocząć z dala od miejskiego zgiełku.\nRozbij namiot na zielonej polanie w otoczeniu przyrody, ciesz się przyjemnym cieniem w upalne dni i budź się przy akompaniamencie śpiewu ptaków. Wieczorami teren zamienia się w wyjątkową strefę integracji i relaksu – przygotowane miejsca na ognisko oraz grilla sprzyjają wspólnemu biesiadowaniu, pieczeniu kiełbasek, rozmowom do późna i podziwianiu rozgwieżdżonego nieba.",
-      "nazwa": " nr 19 pole namiotowe Stanicy",
+      "opis": "Opis domku do uzupełnienia w panelu administracyjnym (Domki → ten domek → Opis).",
+      "nazwa": " nr 19 pole namiotowe",
       "numer": 19,
       "cena": 40,
       "zdjecia": [
