@@ -160,6 +160,10 @@
         {
           "nazwa": "Napoje zimne sprawdź dostępność w lodówce.",
           "cena": "Od 6zł"
+        },
+        {
+          "nazwa": "Piwo butelkowe sprawdź dostępność w lodówce.",
+          "cena": "od 10zł"
         }
       ]
     }
