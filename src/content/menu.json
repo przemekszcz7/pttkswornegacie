@@ -69,15 +69,16 @@
           "etykieta": ""
         },
         {
-          "nazwa": "Flaki Wołowe po Staropolsku",
+          "nazwa": "Flaki Wołowe po kaszubsku*",
           "cena": "22 zł",
-          "opis": "Dobrze doprawione, rozgrzewające flaczki, podawane z chlebem.",
+          "opis": "Tradycyjne, pikantne flaki wołowe po kaszubsku\nDelikatne, starannie przygotowane paski wołowe duszone powoli w głębokim, aromatycznym bulionie wołowo-warzywnym, aż osiągną idealną miękkość.\nCałość zachwyca wyrazistym, lekko pikantnym charakterem dzięki autorskiej kompozycji rozgrzewających przypraw – świeżo mielonego pieprzu, gałki muszkatołowej, imbiru, ostrej papryki oraz dużej ilości aromatycznego majeranku. Podawane na gorąco ze świeżym, chrupiącym pieczywem – doskonałe na sycący, rozgrzewający posiłek",
           "etykieta": ""
         },
         {
-          "nazwa": "Kaszubska",
+          "nazwa": "Kaszubska zupa tradycyjna*",
           "cena": "22zł",
-          "etykieta": "hit"
+          "etykieta": "hit",
+          "opis": "Gęsta, sycąca zupa\nGotowana na esencjonalnym bulionie z duszonymi pieczarkami, ziemniakami, warzywami z dodatkiem pomidorowego przecieru i wyrazistej nuty ostrej papryki oraz pieprzu. Rozgrzewająca, gęsta i aromatyczna – podawana na gorąco ze świeżym, chrupiącym pieczywem."
         }
       ]
     },
