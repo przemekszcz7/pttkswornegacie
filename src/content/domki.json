@@ -826,26 +826,29 @@
       "calendarId": ""
     },
     {
-      "podtytul": "Krótki opis domku – uzupełnij w panelu",
-      "badge": "DLA ? OSÓB",
+      "podtytul": "Pokój nad tawerną.",
+      "badge": "Dla 3 osób",
       "atuty": [
         {
-          "tekst": "Atut domku 1"
+          "tekst": "3 łóżka pojedyncze"
         },
         {
-          "tekst": "Atut domku 2"
+          "tekst": "Prywatna Łazienka"
         },
         {
-          "tekst": "Atut domku 3"
+          "tekst": "Lodówka, czajnik"
         },
         {
-          "tekst": "Atut domku 4"
+          "tekst": "Widok na las"
+        },
+        {
+          "tekst": "Hamaki, leżaki, grill, ognisko"
         }
       ],
-      "opis": "Opis domku do uzupełnienia w panelu administracyjnym (Domki → ten domek → Opis).",
-      "nazwa": "Domek nr 15",
+      "opis": "Komfortowy pokój nad tawerną – wszystko, czego potrzebujesz, w zasięgu ręki\nWygodny, przytulny pokój zlokalizowany tuż nad naszą tawerną to idealna propozycja dla osób, które cenią sobie komfort, bliskość wszystkich udogodnień oraz niepowtarzalny, żeglarsko-wypoczynkowy klimat. To świetna baza dla kajakarzy, rowerzystów, par oraz wszystkich gości szukających wygodnego noclegu w sercu ośrodka.",
+      "nazwa": "Pokój nr 15 (nad tawerną)",
       "numer": 15,
-      "cena": 0,
+      "cena": 240,
       "zdjecia": [
         {
           "image": "/placeholders/foto-1.svg",
