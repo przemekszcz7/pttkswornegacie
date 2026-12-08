@@ -57,7 +57,7 @@
       "tytul": "Rozgrzewające Zupy Domowe",
       "pozycje": [
         {
-          "nazwa": "Tradycyjny żurek domowy",
+          "nazwa": "Tradycyjny żurek domowy*",
           "cena": "22 zł",
           "opis": "Tradycyjny żurek na domowym zakwasie\nKwintesencja polskiej kuchni w najbardziej rozgrzewającym, domowym wydaniu. Głęboki, aromatyczny wywar na wędzonce, zaprawiony naszym własnym, naturalnym zakwasem żytnim, zachwyca idealnym balansem przyjemnej kwaskowatości i wyrazistego, dymnego smaku.\nPodawany na gorąco z soczystą białą kiełbasą, jajkiem na twardo, chrupiącymi skwarkami oraz dużą szczyptą aromatycznego majeranku i świeżo startego chrzanu, które nadają całości niepowtarzalnego charakteru.",
           "etykieta": "Klasyk"
@@ -85,13 +85,13 @@
       "tytul": "Smaki kaszub",
       "pozycje": [
         {
-          "nazwa": "Fasolka kaszubska ",
+          "nazwa": "Fasolka kaszubska z kiełbasą z kaczki.*",
           "cena": "25 zł",
           "opis": "Fasolka po kaszubsku to regionalna, aromatyczna wariacja na temat klasycznej fasolki, w której biała fasola duszona jest w sosie pomidorowym z dodatkiem suszonych, wędzonych śliwek z dodatkiem kiełbasy z kaczki.",
           "etykieta": ""
         },
         {
-          "nazwa": "Bigos kaszubski z kiełbasą z gęsiny.",
+          "nazwa": "Bigos kaszubski z kiełbasą z gęsiny.*",
           "cena": "34 zł ",
           "opis": "Bigos kaszubski z gęsiny to wykwintna, odświętna odsłona tradycyjnego polskiego bigosu, w której klasyczne mięsa wieprzowe zastępuje szlachetna gęsina – jeden z najważniejszych produktów kuchni regionalnej Kaszub i Pomorza.",
           "etykieta": ""
@@ -122,7 +122,7 @@
         {
           "nazwa": "Placki ziemniaczane ",
           "cena": "21 zł / 4szt.",
-          "opis": ".",
+          "opis": "Placki ziemniaczane podawane z śmietaną i z cukrem.",
           "etykieta": ""
         },
         {
