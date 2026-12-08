@@ -105,13 +105,13 @@
       ]
     },
     {
-      "tytul": "Napoje Gorące & Zimne",
+      "tytul": "Przekąski",
       "pozycje": [
         {
-          "nazwa": "Bogata Herbata Zimowa z Miodem",
+          "nazwa": "Frytki 150g",
           "cena": "14 zł",
-          "opis": "Z lipowym miodem, cytryną, pomarańczą i aromatycznymi goździkami.",
-          "etykieta": "Rozgrzewająca"
+          "opis": "Cienkie frytki podawane z sosami.",
+          "etykieta": ""
         },
         {
           "nazwa": "Kawa z Ekspresu (Czarna / Biała)",
