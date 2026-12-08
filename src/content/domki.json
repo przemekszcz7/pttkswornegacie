@@ -1028,7 +1028,7 @@
     },
     {
       "podtytul": "Krótki opis domku – uzupełnij w panelu",
-      "badge": "DLA ? OSÓB",
+      "badge": "DLA WIELU OSÓB",
       "atuty": [
         {
           "tekst": "Atut domku 1"
@@ -1044,9 +1044,9 @@
         }
       ],
       "opis": "Opis domku do uzupełnienia w panelu administracyjnym (Domki → ten domek → Opis).",
-      "nazwa": "Domek nr 19",
+      "nazwa": " nr 19 pole namiotowe",
       "numer": 19,
-      "cena": 0,
+      "cena": 40,
       "zdjecia": [
         {
           "image": "/placeholders/foto-1.svg",
