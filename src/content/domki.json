@@ -59,25 +59,25 @@
     },
     {
       "podtytul": "Komfortowy wypoczynek dla małej rodziny lub przyjaciół",
-      "badge": "DLA 3 OSÓB (STANDARD)",
+      "badge": "Dla 4 osób",
       "atuty": [
         {
-          "tekst": "Łóżko 2-os. + łóżko 1-os."
+          "tekst": "Prywatna łazienka"
         },
         {
-          "tekst": "W pełni wyposażona kuchnia"
+          "tekst": "Lodówka, czajnik"
         },
         {
-          "tekst": "Łazienka z prysznicem"
+          "tekst": "Balkon z widokiem na jezioro Witoczno"
         },
         {
-          "tekst": "Drewniany, duży taras"
+          "tekst": "Taras z grillem."
         }
       ],
-      "opis": "Szeroki, rodzinny domek letniskowy z pełnym węzłem sanitarnym (ciepła woda, prysznic, WC) oraz w pełni zaopatrzoną kuchnią. W środku znajduje się jedno łóżko małżeńskie (dwuosobowe) oraz jedno łóżko pojedyncze. Przy wejściu duży zadaszony taras i meble wypoczynkowe.",
-      "nazwa": "Domek Trzyosobowy",
+      "opis": "Szeroki, rodzinny domek letniskowy z pełnym węzłem sanitarnym (ciepła woda, prysznic, WC) oraz z lodówką i czajnikiem. W środku znajduje się jedna sofa (dwuosobowa) oraz 2 łóżka pojedyncze. Przy wejściu duży zadaszony taras i meble wypoczynkowe.",
+      "nazwa": "Domek 4-os. z antresolą ",
       "numer": 2,
-      "cena": 220,
+      "cena": 240,
       "zdjecia": [
         {
           "image": "https://i.ibb.co/q3P07dQS/646531341-122175689648823864-7407450498153030862-n.jpg",
