@@ -537,7 +537,7 @@
         }
       ],
       "opis": "Klimatyczny domek typu „kurza stopka” – nocleg z wyjątkowym charakterem\nSzukasz miejsca z duszą, które łączy kultowy, wakacyjny klimat z bliskością przyrody? Nasz drewniany domek typu „kurza stopka” to wyjątkowa propozycja dla osób ceniących oryginalną architekturę, swobodę oraz niepowtarzalną atmosferę wypoczynku wśród drzew.\nCharakterystyczna, podwyższona bryła domku zapewnia poczucie prywatności i wspaniały widok na zielone otoczenie z wyższego poziomu, a zadaszona przestrzeń pod wysuniętym piętrem tworzy idealne miejsce na poranną kawę, relaks w cieniu czy schronienie przed letnim deszczem. Wnętrze wykończone naturalnym drewnem pachnie lasem i tworzy ciepłą, przytulną przestrzeń, w której od pierwszej chwili można poczuć prawdziwy wakacyjny luz. Domek ma w łazience WC jednak prysznic trzeba brać w wspólnych sanitariatach pola namiotowego (na przeciw domku)",
-      "nazwa": "Domek nr 10 budżetowa kurza stópka",
+      "nazwa": "Domek nr 10 Budżetowa Kurza stópka",
       "numer": 10,
       "cena": 210,
       "zdjecia": [
@@ -640,26 +640,29 @@
       "calendarId": ""
     },
     {
-      "podtytul": "Krótki opis domku – uzupełnij w panelu",
-      "badge": "DLA ? OSÓB",
+      "podtytul": "Budżetowy domek baby Jagi",
+      "badge": "Dla 3 osób",
       "atuty": [
         {
-          "tekst": "Atut domku 1"
+          "tekst": "3 wbudowane Łóżka pojedyncze"
         },
         {
-          "tekst": "Atut domku 2"
+          "tekst": "Prywatne wc"
         },
         {
-          "tekst": "Atut domku 3"
+          "tekst": "Lodówka, czajnik"
         },
         {
-          "tekst": "Atut domku 4"
+          "tekst": "Balkon mini taras"
+        },
+        {
+          "tekst": "Miejsce na grill, ognisko"
         }
       ],
-      "opis": "Opis domku do uzupełnienia w panelu administracyjnym (Domki → ten domek → Opis).",
-      "nazwa": "Domek nr 12",
+      "opis": "Klimatyczny domek typu „kurza stopka” – nocleg z wyjątkowym charakterem\nSzukasz miejsca z duszą, które łączy kultowy, wakacyjny klimat z bliskością przyrody? Nasz drewniany domek typu „kurza stopka” to wyjątkowa propozycja dla osób ceniących oryginalną architekturę, swobodę oraz niepowtarzalną atmosferę wypoczynku wśród drzew.\nCharakterystyczna, podwyższona bryła domku zapewnia poczucie prywatności i wspaniały widok na zielone otoczenie z wyższego poziomu, a zadaszona przestrzeń pod wysuniętym piętrem tworzy idealne miejsce na poranną kawę, relaks w cieniu czy schronienie przed letnim deszczem. Wnętrze wykończone naturalnym drewnem pachnie lasem i tworzy ciepłą, przytulną przestrzeń, w której od pierwszej chwili można poczuć prawdziwy wakacyjny luz. Domek ma w łazience WC jednak prysznic trzeba brać w wspólnych sanitariatach pola namiotowego (na przeciw domku)",
+      "nazwa": "Domek nr 12 Budżetowa Kurza stópka",
       "numer": 12,
-      "cena": 0,
+      "cena": 210,
       "zdjecia": [
         {
           "image": "/placeholders/foto-1.svg",
