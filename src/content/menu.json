@@ -1,12 +1,12 @@
 {
   "sekcje": [
     {
-      "tytul": "Nasze Smażone Ryby",
+      "tytul": "Nasze Pierogi",
       "pozycje": [
         {
-          "nazwa": "Pstrąg Smażony z Masłem Ziołowym",
-          "cena": "14 zł / 100g",
-          "opis": "Świeży pstrąg z lokalnego potoku, chrupiąca skórka, aromatyczne masło z ziołami.",
+          "nazwa": "Pierogi z mięsem",
+          "cena": "28 zł / 6szt.          38 zł /10szt",
+          "opis": "Ręcznie lepione ciasto kryje w sobie soczysty, bogaty farsz z mięsa wieprzowego, doprawionego szczyptą majeranku, świeżo mielonego pieprzu i aromatycznych przypraw. Całość dopełnia obfita, chrupiąca okrasa ze słodkiej, zrumienionej cebulki oraz wędzonego boczku, która nadaje daniu głęboki, wyrazisty smak i niepowtarzalny aromat.",
           "etykieta": "Specjał Stanicy"
         },
         {
