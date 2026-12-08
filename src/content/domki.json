@@ -913,26 +913,26 @@
       "calendarId": ""
     },
     {
-      "podtytul": "Krótki opis domku – uzupełnij w panelu",
-      "badge": "DLA ? OSÓB",
+      "podtytul": "Leśna oaza dla 2 osób",
+      "badge": "Dla 2 osób",
       "atuty": [
         {
-          "tekst": "Atut domku 1"
+          "tekst": "Prywatna łazienka"
         },
         {
-          "tekst": "Atut domku 2"
+          "tekst": "2 łóżka pojedyncze"
         },
         {
-          "tekst": "Atut domku 3"
+          "tekst": "Lodówka, czajnik"
         },
         {
-          "tekst": "Atut domku 4"
+          "tekst": "Leśny taras z grillem."
         }
       ],
-      "opis": "Opis domku do uzupełnienia w panelu administracyjnym (Domki → ten domek → Opis).",
-      "nazwa": "Domek nr 17",
+      "opis": "Przytulny drewniany domek z prywatną łazienką – wypoczynek blisko natury\nZanurz się w kojącej atmosferze natury, nie rezygnując z wygody i prywatności. Nasz przytulny, drewniany domek letniskowy to idealne miejsce dla osób szukających spokoju, świeżego powietrza oraz ucieczki od codziennego zgiełku. Naturalne drewno we wnętrzu tworzy ciepły, sielski klimat, który od pierwszej chwili pozwala poczuć prawdziwą atmosferę wakacji.\nDomek został zaprojektowany tak, aby zapewnić gościom pełną niezależność i komfortowy wypoczynek. Do dyspozycji oddajemy własną, prywatną łazienkę z prysznicem, wygodne miejsca do spania oraz przytulną strefę relaksu. Tuż przed domkiem czeka miejsce na poranną kawę przy śpiewie ptaków lub wieczorny odpoczynek na świeżym powietrzu po dniu pełnym wrażeń nad wodą i na leśnych szlakach.",
+      "nazwa": "Domek nr 17 stokrotka",
       "numer": 17,
-      "cena": 0,
+      "cena": 160,
       "zdjecia": [
         {
           "image": "/placeholders/foto-1.svg",
