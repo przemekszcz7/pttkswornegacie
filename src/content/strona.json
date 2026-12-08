@@ -14,11 +14,11 @@
     "atuty": [
       {
         "tytul": "Przytulne domki",
-        "opis": "Prywatna łazienka z ciepłą wodą, aneks kuchenny, taras i grill."
+        "opis": "2-3-4 osobowe łącznie 50 miejsc noclegowych."
       },
       {
         "tytul": "Tawerna z klimatem",
-        "opis": "Pyszne domowe jedzenie, świeża smażona ryba i chłodne napoje."
+        "opis": "Pyszne domowe jedzenie, chłodne napoje i lody."
       },
       {
         "tytul": "Raj dla aktywnych",
@@ -27,6 +27,14 @@
       {
         "tytul": "Cisza i spokój",
         "opis": "Piękny las sosnowy, śpiew ptaków i bezpośredni kontakt z naturą. Hamaki umieszczone w lesie pomiędzy drzewami + bogata biblioteczka z książkami."
+      },
+      {
+        "tytul": "Gry i zabawy plenerowe.",
+        "opis": "Siatka do badmintona, bramka, stół do Ping ponga, lotki"
+      },
+      {
+        "tytul": "Zielona strefa relaksu",
+        "opis": "30 leżaków, 20 hamaków."
       }
     ],
     "etykieta": "Nowy Rozdział Od 2025 Roku",
