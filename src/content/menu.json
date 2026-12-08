@@ -143,11 +143,23 @@
       "pozycje": [
         {
           "nazwa": "Kawa Costa ekspresso",
-          "cena": "10z.l"
+          "cena": "10zł"
         },
         {
           "nazwa": "Kawa Costa (americano, latte, cappuccino, flat white)",
           "cena": "14zł"
+        },
+        {
+          "nazwa": "Herbata (czarna, zielona, owocowa)",
+          "cena": "8zł"
+        },
+        {
+          "nazwa": "Piwo Zwierzyniec z beczki",
+          "cena": "13zł/ 0.3l.         15zł/0.5l."
+        },
+        {
+          "nazwa": "Napoje zimne sprawdź dostępność w lodówce.",
+          "cena": "Od 6zł"
         }
       ]
     }
