@@ -1063,24 +1063,30 @@
       "calendarId": ""
     },
     {
-      "podtytul": "Krótki opis domku – uzupełnij w panelu",
+      "podtytul": "Pole namiotowe wśród drzew.",
       "badge": "DLA WIELU OSÓB",
       "atuty": [
         {
-          "tekst": "Atut domku 1"
+          "tekst": "Sanitariaty z ciepłą wodą"
         },
         {
-          "tekst": "Atut domku 2"
+          "tekst": "Oddzielony parking od pola namiotowego."
         },
         {
-          "tekst": "Atut domku 3"
+          "tekst": "Nią akceptujemy głośnej muzyki -cenimy ciszę"
         },
         {
-          "tekst": "Atut domku 4"
+          "tekst": "Widok na jezioro Witoczno"
+        },
+        {
+          "tekst": "leżaki, hamaki"
+        },
+        {
+          "tekst": "ognisko i grill"
         }
       ],
-      "opis": "Opis domku do uzupełnienia w panelu administracyjnym (Domki → ten domek → Opis).",
-      "nazwa": " nr 19 pole namiotowe",
+      "opis": "Rozbij namiot na zielonej polanie w otoczeniu pachnącego sosnowego lasu, ciesz się przyjemnym cieniem w upalne dni i budź się przy akompaniamencie śpiewu ptaków oraz cichego plusku fal. Zaledwie kilka kroków dzieli Cię od linii brzegowej i pomostów, skąd możesz podziwiać malownicze zachody słońca nad jeziorem Witoczno, powędkować lub wyruszyć na wodną wyprawę. Wieczorami teren zamienia się w wyjątkową strefę relaksu – przygotowane miejsca na ognisko oraz grilla sprzyjają wspólnemu biesiadowaniu i rozmowom pod rozgwieżdżonym kaszubskim niebem.",
+      "nazwa": "Pole namiotowe",
       "numer": 19,
       "cena": 40,
       "zdjecia": [
