@@ -365,11 +365,11 @@
       "cena": 160,
       "zdjecia": [
         {
-          "image": "/placeholders/foto-1.svg",
+          "image": "/uploads/2154.jpg",
           "alt": "Zdjęcie 1"
         },
         {
-          "image": "/placeholders/foto-2.svg",
+          "image": "/uploads/2155.jpg",
           "alt": "Zdjęcie 2"
         },
         {
@@ -700,34 +700,28 @@
       "calendarId": ""
     },
     {
-      "podtytul": "Domek czarownicy.",
+      "podtytul": "Pokój nad tawerną ze wspólnym korytarzem.",
       "badge": "Dla 3 osób",
       "atuty": [
+        {
+          "tekst": "3 pojedyncze łóżka"
+        },
         {
           "tekst": "Prywatna łazienka"
         },
         {
-          "tekst": "3 wbudowane łóżka pojedyncze"
+          "tekst": "Widok na las"
         },
         {
-          "tekst": "Balkon z nimi tarasem"
+          "tekst": "Dostępne miejsce na grill i ognisko."
         },
         {
-          "tekst": "Widok na las i jezioro"
-        },
-        {
-          "tekst": "Lodówka, czajnik"
-        },
-        {
-          "tekst": "Oryginalny, kultowy styl, jedyny w Polsce"
-        },
-        {
-          "tekst": "Parking przy wejściu do domku"
+          "tekst": "Leżaki, hamaki."
         }
       ],
-      "opis": "Klimatyczny domek typu „kurza stopka” – nocleg z wyjątkowym charakterem\nSzukasz miejsca z duszą, które łączy kultowy, wakacyjny klimat z bliskością przyrody? Nasz drewniany domek typu „kurza stopka” to wyjątkowa propozycja dla osób ceniących oryginalną architekturę, swobodę oraz niepowtarzalną atmosferę wypoczynku wśród drzew.\nCharakterystyczna, podwyższona bryła domku zapewnia poczucie prywatności i wspaniały widok na zielone otoczenie z wyższego poziomu, a zadaszona przestrzeń pod wysuniętym piętrem tworzy idealne miejsce na poranną kawę, relaks w cieniu czy schronienie przed letnim deszczem. Wnętrze wykończone naturalnym drewnem pachnie lasem i tworzy ciepłą, przytulną przestrzeń, w której od pierwszej chwili można poczuć prawdziwy wakacyjny luz.",
-      "nazwa": "Domek nr 13 Kurze stópki",
-      "numer": 13,
+      "opis": "Komfortowy pokój nad tawerną – wszystko, czego potrzebujesz, w zasięgu ręki\nWygodny, przytulny pokój zlokalizowany tuż nad naszą tawerną to idealna propozycja dla osób, które cenią sobie komfort, bliskość wszystkich udogodnień oraz niepowtarzalny, drewniany klimat. To świetna baza dla kajakarzy, rowerzystów, par oraz wszystkich gości szukających wygodnego noclegu w sercu ośrodka.",
+      "nazwa": "Pokój nr 14 (nad tawerną)",
+      "numer": 14,
       "cena": 240,
       "zdjecia": [
         {
@@ -766,28 +760,34 @@
       "calendarId": ""
     },
     {
-      "podtytul": "Pokój nad tawerną ze wspólnym korytarzem.",
+      "podtytul": "Domek czarownicy.",
       "badge": "Dla 3 osób",
       "atuty": [
-        {
-          "tekst": "3 pojedyncze łóżka"
-        },
         {
           "tekst": "Prywatna łazienka"
         },
         {
-          "tekst": "Widok na las"
+          "tekst": "3 wbudowane łóżka pojedyncze"
         },
         {
-          "tekst": "Dostępne miejsce na grill i ognisko."
+          "tekst": "Balkon z nimi tarasem"
         },
         {
-          "tekst": "Leżaki, hamaki."
+          "tekst": "Widok na las i jezioro"
+        },
+        {
+          "tekst": "Lodówka, czajnik"
+        },
+        {
+          "tekst": "Oryginalny, kultowy styl, jedyny w Polsce"
+        },
+        {
+          "tekst": "Parking przy wejściu do domku"
         }
       ],
-      "opis": "Komfortowy pokój nad tawerną – wszystko, czego potrzebujesz, w zasięgu ręki\nWygodny, przytulny pokój zlokalizowany tuż nad naszą tawerną to idealna propozycja dla osób, które cenią sobie komfort, bliskość wszystkich udogodnień oraz niepowtarzalny, drewniany klimat. To świetna baza dla kajakarzy, rowerzystów, par oraz wszystkich gości szukających wygodnego noclegu w sercu ośrodka.",
-      "nazwa": "Pokój nr 14 (nad tawerną)",
-      "numer": 14,
+      "opis": "Klimatyczny domek typu „kurza stopka” – nocleg z wyjątkowym charakterem\nSzukasz miejsca z duszą, które łączy kultowy, wakacyjny klimat z bliskością przyrody? Nasz drewniany domek typu „kurza stopka” to wyjątkowa propozycja dla osób ceniących oryginalną architekturę, swobodę oraz niepowtarzalną atmosferę wypoczynku wśród drzew.\nCharakterystyczna, podwyższona bryła domku zapewnia poczucie prywatności i wspaniały widok na zielone otoczenie z wyższego poziomu, a zadaszona przestrzeń pod wysuniętym piętrem tworzy idealne miejsce na poranną kawę, relaks w cieniu czy schronienie przed letnim deszczem. Wnętrze wykończone naturalnym drewnem pachnie lasem i tworzy ciepłą, przytulną przestrzeń, w której od pierwszej chwili można poczuć prawdziwy wakacyjny luz.",
+      "nazwa": "Domek nr 13 Kurze stópki",
+      "numer": 13,
       "cena": 240,
       "zdjecia": [
         {
