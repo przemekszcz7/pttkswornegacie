@@ -886,26 +886,32 @@
       "calendarId": ""
     },
     {
-      "podtytul": "Krótki opis domku – uzupełnij w panelu",
+      "podtytul": "Okna panoramiczne na jezioro Witoczno.",
       "badge": "DLA 4 OSÓB",
       "atuty": [
         {
-          "tekst": "Atut domku 1"
+          "tekst": "4 pojedyncze łóżka"
         },
         {
-          "tekst": "Atut domku 2"
+          "tekst": "Prywatna łazienka"
         },
         {
-          "tekst": "Atut domku 3"
+          "tekst": "Lodówka, czajnik"
         },
         {
-          "tekst": "Atut domku 4"
+          "tekst": "Prywatna przestrzeń oddalona od innych gości"
+        },
+        {
+          "tekst": "widok na jezioro"
+        },
+        {
+          "tekst": "meble ogrodowe, leżaki, grill"
         }
       ],
-      "opis": "Opis domku do uzupełnienia w panelu administracyjnym (Domki → ten domek → Opis).",
-      "nazwa": "Domek nr 16 / holenderski",
+      "opis": "Przemyślany układ wnętrza zapewnia wygodę porównywalną z domowym apartamentem – do dyspozycji gości oddajemy przytulny salon z panoramicznym widokiem na wodę, funkcjonalny aneks kuchenny, wygodne miejsca do spania dla 4 osób oraz własną, prywatną łazienkę. Tuż przed domkiem czeka przestrzeń do wypoczynku na świeżym powietrzu, idealna na relaks z książką, leniwe popołudnia lub wieczorny odpoczynek przy zachodzie słońca nad jeziorem.\nNajważniejsze atuty i wyposażenie domku:\n• Bezpośredni widok na jezioro – wyjątkowe położenie blisko linii brzegowej pozwalające cieszyć się bliskością wody od świtu do zmierzchu.\n• Komfortowa przestrzeń dla 4 osób – wygodny układ wnętrza zapewniający swobodę, prywatność i spokojny sen dla wszystkich gości.\n• Prywatna łazienka – własna łazienka z prysznicem, umywalką i toaletą gwarantująca pełną niezależność.\n• Funkcjonalny aneks kuchenny i salon – idealne warunki do przygotowania porannego śniadania czy wieczornego relaksu (a na ciepły, domowy obiad zapraszamy zaledwie kilka kroków dalej, do naszej tawerny).\n• Doskonała lokalizacja – bezpośrednia bliskość pomostów, kąpieliska, strefy ogniskowej oraz szlaków kajakowych i leśnych.\n",
+      "nazwa": "Domek nr 16 / Domek holenderski (przyczepa)",
       "numer": 16,
-      "cena": 230,
+      "cena": 240,
       "zdjecia": [
         {
           "image": "/uploads/img_20260527_145743-1-.jpg",
