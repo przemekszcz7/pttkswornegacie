@@ -2,11 +2,13 @@ import strona from './content/strona.json';
 import ustawienia from './content/ustawienia.json';
 import domkiFile from './content/domki.json';
 import menuFile from './content/menu.json';
+import regulaminFile from './content/regulamin.json';
 
 export const STRONA = strona;
 export const USTAWIENIA = ustawienia;
 export const DOMKI = domkiFile.domki;
 export const MENU = menuFile.sekcje;
+export const REGULAMIN = regulaminFile;
 
 export type Domek = (typeof domkiFile.domki)[number];
 
