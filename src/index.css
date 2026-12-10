@@ -76,3 +76,14 @@
   background-size: 24px 24px;
   background-position: 0 0, 12px 12px;
 }
+/* Treść regulaminu renderowana z Markdown (panel → Regulamin) */
+.regulamin-tresc p { margin-bottom: 0.75rem; }
+.regulamin-tresc p:last-child { margin-bottom: 0; }
+.regulamin-tresc strong { color: #fff; font-weight: 700; }
+.regulamin-tresc a { color: var(--color-tawerna-gold, #c5a880); text-decoration: underline; }
+.regulamin-tresc a:hover { color: #fff; }
+.regulamin-tresc ol { list-style: decimal; padding-left: 1.5rem; }
+.regulamin-tresc ol > li { margin-bottom: 0.75rem; padding-left: 0.25rem; }
+.regulamin-tresc ol > li > p { margin-bottom: 0.5rem; }
+.regulamin-tresc ul { list-style: disc; padding-left: 1.25rem; margin: 0.5rem 0; color: #d1c2a5; }
+.regulamin-tresc ul > li { margin-bottom: 0.35rem; }
