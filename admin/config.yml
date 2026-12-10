@@ -319,6 +319,32 @@ collections:
       - name: opis
         label: Opis w stopce
         widget: text
+  - name: regulamin
+    label: '📜 Regulamin serwisu'
+    file: src/content/regulamin.json
+    format: json
+    fields:
+    - name: obowiazujeOd
+      label: Regulamin obowiązuje od dnia (np. 13.09.2026)
+      widget: string
+    - name: paragrafy
+      label: Paragrafy regulaminu
+      widget: list
+      label_singular: paragraf
+      summary: '{{fields.numer}} {{fields.tytul}}'
+      fields:
+      - name: numer
+        label: Numer (np. § 1)
+        widget: string
+      - name: tytul
+        label: Tytuł paragrafu
+        widget: string
+      - name: tresc
+        label: Treść
+        widget: markdown
+        buttons: [bold, italic, link, bulleted-list, numbered-list]
+        editor_components: []
+        hint: 'Punkty numerowane (1., 2., 3.) pisz jako listę numerowaną, a wypunktowania pod nimi jako listę wypunktowaną.'
   - name: menu
     label: 🍽️ Menu Tawerny
     file: src/content/menu.json
