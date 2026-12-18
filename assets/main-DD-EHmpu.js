@@ -254,12 +254,22 @@ Nowoczesna, wyjątkowo chrupiąca odsłona klasycznych frytek, której trudno si
 3. Umowę pomiędzy Klientem a Usługodawcą uważa się za zawartą z chwilą otrzymania przez Klienta automatycznego potwierdzenia Rezerwacji za pośrednictwem Google Calendar, następującego po zaksięgowaniu pełnej płatności zgodnie z § 5.
 
 4. Usługodawca zastrzega sobie prawo do odmowy potwierdzenia Rezerwacji w przypadku braku dostępności wybranego terminu, o czym niezwłocznie poinformuje Klienta.`},{numer:"§ 5",tytul:"Ceny i płatności",tresc:`1. Ceny wynajmu poszczególnych domków wskazane są w Serwisie i wyrażone są w złotych polskich (PLN) za dobę.
+2. Płatność za Rezerwację następuje z góry, w całości, jeżeli rezerwacja jest maksymalnie do dwóch dni, 50% w momencie dokonywania Rezerwacji za więcej niż 3dni za pośrednictwem Serwisu.
+3. Klient płaci za zamówioną usługę poprzez wpłatę na rachunek bankowy PL43 1050 1520 1000 0090 8225 4195, lub blikiem na telefon na numer 513578986.
+4. Rezerwacja jest uznawana za potwierdzoną tylko kiedy otrzymamy kopię wpłaty na maila pttkswornegacie@gmail.com.
+5. Dodatkowe opłaty:
 
-2. Płatność za Rezerwację następuje z góry, w całości, w momencie dokonywania Rezerwacji za pośrednictwem Serwisu.
+   \\* Parking 20zł / doba
 
-3. Klient płaci za zamówioną usługę poprzez zewnętrzny system płatności ING Pay, obsługiwany przez ING Bank Śląski S.A. z siedzibą w Katowicach.
+   \\* Zwierzę 20zł / doba
 
-4. Rezerwacja jest uznawana za potwierdzoną z chwilą zaksięgowania pełnej płatności.`},{numer:"§ 6",tytul:"Zmiana i anulowanie Rezerwacji",tresc:`1. Klient może dokonać zmiany terminu lub anulować Rezerwację, kontaktując się z Usługodawcą pod adresem e-mail [pttkswornegacie@gmail.com](mailto:pttkswornegacie@gmail.com) lub telefonicznie pod numerem [798 550 017](tel:+48798550017), nie później niż 14 dni przed planowanym terminem rozpoczęcia usługi.
+   \\* Pościel + ręcznik 20zł / komplet (powyżej 5 nocy w cenie)
+
+   \\* Ręcznik 5zł / szt
+
+   \\* Prąd 2zł kWh ( 1 kWh w cenie codziennie)
+
+   DEPOZYT JEST OBOWIĄZKOWY 200zł gotówką, zwracalny w dniu wyjazdu po sprawdzeniu.`},{numer:"§ 6",tytul:"Zmiana i anulowanie Rezerwacji",tresc:`1. Klient może dokonać zmiany terminu lub anulować Rezerwację, kontaktując się z Usługodawcą pod adresem e-mail [pttkswornegacie@gmail.com](mailto:pttkswornegacie@gmail.com) lub telefonicznie pod numerem [798 550 017](tel:+48798550017), nie później niż 14 dni przed planowanym terminem rozpoczęcia usługi.
 
 2. W przypadku anulowania Rezerwacji z zachowaniem powyższego terminu, wpłacona kwota podlega zwrotowi w całości.
 
